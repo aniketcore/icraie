@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 
 export const metadata: Metadata = {
   title: "Disclaimer",
-  description: "Conference disclaimer for ICRAIE 2025.",
+  description: "Conference disclaimer for ICRAIE 2020.",
 };
 
 export default function DisclaimerPage() {

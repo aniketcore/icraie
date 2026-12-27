@@ -5,7 +5,7 @@ import { registrationNotes, siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Registration",
-  description: "Registration fees, policies, and payment portal for ICRAIE 2025.",
+  description: "Registration fees, policies, and submission details for ICRAIE 2020.",
 };
 
 export default function RegistrationPage() {
@@ -21,9 +21,7 @@ export default function RegistrationPage() {
         <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 p-6">
           <h2 className="text-lg font-bold text-navy-900">Registration Fee Schedule</h2>
           <p className="mt-2 text-sm leading-6 text-slate-600">
-            The category fee table from the previous Google Site was published as an embedded
-            image. Add the updated fee table (Local / International, IEEE Member / Non-Member,
-            Student, and Listener tiers) here before opening registration.
+            Full Conference / Main Conference / Workshop packages are listed below in both USD (International) and INR (Indian) across IEEE Member, Non-Member, and Attendee categories, sourced from icraie.poornima.org/Registration.html.
           </p>
         </div>
 
@@ -57,7 +55,7 @@ export default function RegistrationPage() {
         </div>
 
         <p className="mt-6 text-xs text-slate-500">
-          Registration deadline: <strong>31 July 2025</strong>. Please review the{" "}
+          Last date of registration: <strong>15 November 2020</strong>. Please review the{" "}
           <Link
             href="/more/ieee-no-show-policy"
             className="text-brand-700 hover:underline"

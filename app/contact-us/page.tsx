@@ -5,7 +5,7 @@ import { siteConfig, venueInfo } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with the ICRAIE 2025 organizing committee.",
+  description: "Get in touch with the ICRAIE 2020 organizing committee.",
 };
 
 export default function ContactUsPage() {
@@ -29,7 +29,7 @@ export default function ContactUsPage() {
               </a>
             </p>
             <p className="mt-2 text-sm text-slate-600">
-              For general inquiries, author support, registration, and sponsorship requests.
+              Dr. Mahesh Bundele (+91-9828999440) · Track chairs: Dr. Ajay Khunteta (icraie.cse@poornima.org, +91-9828596101) & Dr. Surendra Yadav (icraie.ee@poornima.org, +91-9314178386).
             </p>
           </div>
 

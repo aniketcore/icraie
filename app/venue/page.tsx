@@ -4,7 +4,7 @@ import { siteConfig, venueInfo } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Venue",
-  description: "Venue information, campus address, and nearby attractions for ICRAIE 2025.",
+  description: "Venue information, campus address, and transit distances for ICRAIE 2020.",
 };
 
 export default function VenuePage() {

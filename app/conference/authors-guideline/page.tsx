@@ -5,11 +5,11 @@ import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Author's Guideline",
-  description: "Full paper submission, review, and publication guidelines for ICRAIE 2025.",
+  description: "Full paper submission, review, and publication guidelines for ICRAIE 2020.",
 };
 
 const rules = [
-  "Submit full papers of 4 to a maximum of 6 pages (A4 size) in PDF format electronically via EDAS.",
+  "Submit full papers of 4 to a maximum of 6 pages (A4 size) in PDF format via EasyChair (extra pages incur 500 INR / USD 50 per page).",
   "Each paper must be original and unpublished work that has not been submitted elsewhere.",
   "Similarity checked via Turnitin / iThenticate must not exceed 25%. Submissions above 25% will not be processed for review.",
   "All submissions must follow the official IEEE Conference format template (Word or LaTeX).",
@@ -23,7 +23,7 @@ export default function AuthorsGuidelinePage() {
       <PageHeader
         eyebrow="Conference"
         title="Author's Guideline"
-        description="Instructions for preparing, submitting, registering, and publishing papers at ICRAIE 2025."
+        description="Instructions for preparing, submitting, registering, and publishing papers at ICRAIE 2020."
       />
 
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
@@ -50,7 +50,7 @@ export default function AuthorsGuidelinePage() {
                 rel="noreferrer"
                 className="inline-flex items-center rounded-md bg-navy-900 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-navy-800"
               >
-                Submit via EDAS
+                View Call for Papers & Submit
               </a>
               <a
                 href={siteConfig.links.ieeeTemplate}
@@ -89,7 +89,7 @@ export default function AuthorsGuidelinePage() {
           <div className="rounded-lg border border-brand-700/20 bg-brand-50 p-6">
             <h2 className="text-lg font-bold text-navy-900">Publication</h2>
             <p className="mt-2 text-sm leading-6 text-slate-700">
-              All accepted and presented papers will be submitted to the{" "}
+              All accepted and presented papers (passed via IEEE PDF eXpress ID: 51050XP) will be submitted to the{" "}
               <strong>IEEE Xplore&reg; Digital Library</strong> and indexed by Scopus, subject
               to meeting IEEE quality review requirements. All previous ICRAIE proceedings are
               indexed in Scopus.

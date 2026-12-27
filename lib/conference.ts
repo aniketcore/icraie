@@ -1,26 +1,23 @@
 export const siteConfig = {
-  shortName: "ICRAIE 2025",
-  edition: "9th Edition",
+  shortName: "ICRAIE 2020",
+  edition: "4th Edition",
   fullName:
-    "9th International Conference on Recent Advances and Innovations in Engineering",
-  ieeeRecord: "IEEE Record #65839",
-  theme: "Advanced Technologies for a Sustainable and Automated Future",
-  dates: "23 – 24 August 2025",
-  venueShort: "Taylor's University Lakeside Campus",
-  city: "Kuala Lumpur, Malaysia",
-  email: "ICRAIE25@taylors.edu.my",
-  copyright: "© 2025 Taylor's University. All Rights Reserved.",
+    "4th IEEE International Conference and Workshops on Recent Advances and Innovations in Engineering",
+  ieeeRecord: "IEEE Record #50510",
+  theme: "Recent Advances and Innovations in Engineering",
+  dates: "1 – 3 December 2020",
+  venueShort: "Poornima College of Engineering",
+  city: "Jaipur, Rajasthan, India",
+  email: "maheshbundele@poornima.org",
+  copyright: "© 2020 Poornima College of Engineering. All Rights Reserved.",
   links: {
-    paperSubmission: "https://edas.info/newPaper.php?c=33236",
+    paperSubmission: "https://www.icraie.poornima.org/Call_for_Papers.html",
     ieeeTemplate: "https://www.ieee.org/conferences/publishing/templates.html",
-    registrationPortal:
-      "https://taylorspay.taylors.edu.my/TaylorsPay/TEPP/9D3B20774CED69158BE2BA3AAFFC4BEBF9E4A5FFD04F510EE6D493F7E75A802C",
-    programBookletView:
-      "https://drive.google.com/file/d/16Adn96gRkpDl6bP5L4kGLEwm5gL0RNZe/view",
-    programBookletPreview:
-      "https://drive.google.com/file/d/16Adn96gRkpDl6bP5L4kGLEwm5gL0RNZe/preview",
+    registrationPortal: "https://www.icraie.poornima.org/Registration.html",
+    programBookletView: "https://www.icraie.poornima.org/",
+    programBookletPreview: "https://www.icraie.poornima.org/",
     venueMap:
-      "https://www.google.com/maps/search/?api=1&query=Taylor%27s+University+Lakeside+Campus+Subang+Jaya+Malaysia",
+      "https://www.google.com/maps/search/?api=1&query=Poornima+College+of+Engineering+Sitapura+Jaipur+302022+India",
   },
 };
 
@@ -68,81 +65,56 @@ export const navigation: NavItem[] = [
 ];
 
 export const importantDates = [
-  { label: "Full Paper Submission Deadline", date: "30 June 2025" },
-  { label: "Acceptance Notification", date: "15 July 2025" },
-  { label: "Registration Deadline", date: "31 July 2025" },
-  { label: "Final Paper Submission Deadline", date: "31 July 2025" },
-  { label: "Conference Dates", date: "23 – 24 August 2025", highlight: true },
+  { label: "Workshop Proposal Submission", date: "31 May 2020" },
+  { label: "Full Paper & Tutorial Submission", date: "30 June 2020" },
+  { label: "Acceptance Notification", date: "31 August 2020" },
+  { label: "Camera-Ready Submission (Reg: 15 Nov)", date: "30 October 2020" },
+  { label: "Conference Dates", date: "1 – 3 December 2020", highlight: true },
 ];
 
 export const conferenceTopics = [
   {
-    title: "Artificial Intelligence, Cybersecurity & Machine Learning in Engineering",
+    title: "Track I: Computer Science Engineering / Information Technology",
     items: [
-      "AI-driven design and optimization",
-      "Predictive maintenance and smart diagnostics",
-      "Securing industrial control systems",
-      "Cyber-physical security",
-      "Blockchain for engineering applications",
+      "Artificial Intelligence, Neural Networks & Soft Computing",
+      "Genetic Algorithms, Optimization & Computer Algorithms",
+      "Automated Software Engineering & Computational Intelligence",
+      "Parallel, Distributed, Mobile & High Performance Computing",
+      "Security, Cryptography & Internet of Things (IoT)",
+      "Data Mining, Big Data, NLP & ICT for Healthcare",
     ],
   },
   {
-    title: "Internet of Things (IoT) & Smart Systems",
+    title: "Track II: Electronics & Communication Engineering",
     items: [
-      "IoT in industrial automation",
-      "Smart cities and infrastructure",
-      "Cyber-physical systems",
+      "Wireless Communication, Sensor & Cognitive Radio Networks",
+      "Digital Signal Processing & Modulation Techniques",
+      "VLSI, VHDL, System-On-Chip & Real-Time Embedded Systems",
+      "Remote Sensing, Radar & Satellite Communications",
+      "Smart Antennas, RF ICs, EMI/EMC & Optical Communications",
+      "Nanoelectronics, Quantum Computing & Vehicular Electronics",
     ],
   },
   {
-    title: "Advanced Materials & Nanotechnology",
+    title: "Track III: Electrical Engineering",
     items: [
-      "Nanomaterials for engineering applications",
-      "Advanced composites and smart materials",
-      "3D printing and additive manufacturing",
+      "Renewable Energy Sources, Smart & Micro Grids",
+      "Power System Stability, Control & Optimization",
+      "Power Electronics Drives, Control & Power Quality",
+      "Hybrid Electrical Vehicles & Wireless Power Transmission",
+      "High Voltage AC/DC, Insulation & Lightning Protection",
+      "SCADA, Energy Efficiency & Audit, Electrical Machines",
     ],
   },
   {
-    title: "Robotics, Automation & Industry 4.0",
+    title: "Workshops & Tutorials (3 December 2020)",
     items: [
-      "Autonomous systems and robots in industry and other fields",
-      "Human-robot interaction",
-      "Robotic control and perception",
-      "Digital twins and simulation",
-      "Smart factories and lean manufacturing",
-    ],
-  },
-  {
-    title: "Transportation & Automotive Engineering",
-    items: [
-      "Electric and autonomous vehicles",
-      "Smart transportation systems and infrastructure",
-    ],
-  },
-  {
-    title: "Computer Science & Engineering",
-    items: [
-      "Software engineering and development",
-      "Computer architecture and hardware",
-      "Databases and big data",
-      "Cybersecurity and data protection",
-    ],
-  },
-  {
-    title: "Aerospace Engineering",
-    items: [
-      "Unmanned aerial systems (UAS)",
-      "Space exploration technologies",
-      "Advanced propulsion and materials for aerospace",
-    ],
-  },
-  {
-    title: "Energy Systems & Power Engineering",
-    items: [
-      "Smart grids and energy storage",
-      "Renewable energy integration",
-      "Renewable energy technologies",
-      "Energy efficiency technologies",
+      "Big Data & Pervasive Computing",
+      "Software Defined Networking / NFV & Hardware Security",
+      "Smart City & Wearable Sensors Devices and Technologies",
+      "Smart Grid, Micro Grids & Renewable Energy",
+      "Thin Film Technology",
+      "Image & Video Processing and Wireless Sensor Networks",
     ],
   },
 ];
@@ -150,8 +122,8 @@ export const conferenceTopics = [
 export const organizers = [
   {
     role: "Organized By",
-    name: "Taylor's University",
-    location: "Subang Jaya, Selangor, Malaysia",
+    name: "Universiti Teknologi MARA (UiTM) Kedah Branch",
+    location: "Sungai Petani, Kedah, Malaysia",
   },
   {
     role: "In Collaboration With",
@@ -159,86 +131,90 @@ export const organizers = [
     location: "Jaipur, Rajasthan, India",
   },
   {
-    role: "Technically Sponsored By",
-    name: "IEEE Robotics & Automation Society (RAS)",
-    location: "Malaysia Chapter",
+    role: "Technical & Financial Sponsor",
+    name: "IEEE Delhi Section",
+    location: "Co-sponsored with IEEE CS Poland, CIS & IE/IA Malaysia",
   },
 ];
 
 export const keynoteSpeakers = [
   {
-    name: "Prof. Dr. Chong Kok Keong",
-    initials: "CK",
-    title: "Senior Professor",
-    affiliation: "Lee Kong Chian Faculty of Engineering and Science, UTAR",
-    focus: "Solar Energy Engineering, Nanomaterials & Green Technologies",
-    bio: "Prof. Dr. Chong Kok-Keong received his B.Sc. (Hons) 1st class degree from University of Malaya in 1998 and Ph.D. (Optical Engineering) degree from Universiti Teknologi Malaysia in 2002. He was a Fulbright visiting scholar at Princeton University, USA in 2015 and currently serves as Senior Professor at Universiti Tunku Abdul Rahman (UTAR). With more than 25 years in solar energy engineering, his research spans emerging solar cell technologies, concentrating solar power, nanomaterials, and green technologies. He has published over 130 articles in high-impact journals including Nature and is listed in Stanford University's top 2% scientists worldwide. He has led ten external grants totalling RM 7 million, completed over 32 consultancy projects, and received honors including TRSM 2018, the MTSF Science & Technology Award 2017, and Fellowships of the Academy of Science Malaysia (2019) and AAET (2018). He serves as Associate Editor for Frontiers in Energy Research and the International Journal of Photoenergy.",
+    name: "Prof. Maria Ganzha",
+    initials: "MG",
+    title: "Associate Professor & Tutorial Chair",
+    affiliation: "Warsaw University of Technology, Poland",
+    focus: "Semantic Technologies & IoT Interoperability",
+    bio: "Maria Ganzha is an Associate Professor at the Warsaw University of Technology (Warsaw, Poland). She holds an MS and a PhD in mathematics from Moscow State University, Russia, and a Doctor of Science degree in Computer Science from the Polish Academy of Sciences. She has published close to 200 research papers, serves on editorial boards of 5 journals and a book series, and has been invited to program committees of more than 250 conferences. She is also the Principal Investigator of the SRIPAS team in the INTER-IoT project.",
   },
   {
-    name: "Prof. Ir. Dr. Hazlee Azil Illias",
-    initials: "HA",
-    title: "Professor",
-    affiliation: "Faculty of Engineering, Universiti Malaya",
-    focus: "High Voltage Engineering, Insulation Diagnostics & AI in Power Systems",
-    bio: "Professor Ir. Dr. Hazlee Azil Illias is a leading expert in high voltage engineering and electrical insulation diagnostics at the Department of Electrical Engineering, Universiti Malaya. He earned his Ph.D. in Electrical Engineering from the University of Southampton, UK, and is a Chartered Engineer (UK), Professional Engineer (Malaysia), Fellow of the IET, and Senior Member of IEEE. He has authored over 70 ISI-indexed journal papers, secured nearly RM 3 million in research grants, and supervised over 45 postgraduate theses. His work covers partial discharge phenomena, condition monitoring, lightning overvoltage, and AI-based diagnostics in power systems. Recognized among Stanford's Top 2% Scientists globally, he also serves as Director of the Corporate Ranking Centre at Universiti Malaya and Associate Editor of IET Science Measurement and Technology.",
+    name: "Prof. Rajkumar Buyya",
+    initials: "RB",
+    title: "Redmond Barry Distinguished Professor & Director, CLOUDS Lab",
+    affiliation: "University of Melbourne, Australia",
+    focus: "Cloud Computing & Distributed Systems",
+    bio: "Dr. Rajkumar Buyya is a Redmond Barry Distinguished Professor and Director of the Cloud Computing and Distributed Systems (CLOUDS) Laboratory at the University of Melbourne, Australia, and founding CEO of Manjrasoft Pty Ltd. A former Australian Research Council Future Fellow (2012–2016), IEEE Fellow, and founding Editor-in-Chief of IEEE Transactions on Cloud Computing, he is among the most highly cited authors in computer science and software engineering worldwide (h-index 123, g-index 271, 79,000+ citations) and received the Scopus Researcher of the Year 2017 award.",
   },
   {
-    name: "Prof. Ir. Dr. Khalina Abdan",
-    initials: "KA",
-    title: "Professor",
-    affiliation: "Faculty of Engineering, Universiti Putra Malaysia",
-    focus: "Sustainable Materials, Green Building & Natural Fiber Composites",
-    bio: "Prof. Ir. Dr. Khalina Abdan is a Professional Engineer (Malaysia) and Fellow of the Academy of Science Malaysia, renowned for her contributions to engineering and sustainable materials at the Faculty of Engineering, Universiti Putra Malaysia. With over two decades of academic and professional leadership, she has pioneered green building materials and natural fiber composites—transforming local biomass and agricultural residues into sustainable industrial solutions, including commercialized oil palm and kenaf fiber composites. Her research has produced multiple patents, prestigious awards, and inclusion among the world's top 2% of scientists in 2023. She continues to shape national standards and advance Malaysia's sustainable technology ecosystem.",
+    name: "Prof. Paweł Gepner",
+    initials: "PG",
+    title: "Platform Architect, High Performance Computing",
+    affiliation: "Intel, France",
+    focus: "High Performance Computing & Server Architecture",
+    bio: "Paweł Gepner holds master's and PhD degrees in Computer Science from Warsaw University of Technology, Poland, and has authored 50 technical papers on Computer Science and Technology. Joining Intel in 1996, he became EMEA Architect focused on HPC in 2001 and has led server and HPC development projects including fault-tolerant IA-32 systems, Bull's Itanium 2 system, and collaborations with TASK, SKODA, VW, and CERN.",
   },
   {
-    name: "Assoc. Prof. Ir. Dr. Yap Tze Chuen",
-    initials: "YT",
-    title: "Associate Professor",
-    affiliation: "Heriot-Watt University Malaysia",
-    focus: "Additive Manufacturing, Tribology & Sustainable Technology",
-    bio: "Associate Professor Ir. Dr. Yap Tze Chuen is a Chartered Engineer (UK), Professional Engineer (Malaysia), and Senior Fellow of the Higher Education Academy (UK) at Heriot-Watt University Malaysia. Holding a Ph.D. in Engineering from Multimedia University and over two decades of academic and professional experience, his research focuses on dry wear and friction, additive manufacturing, and sustainable technology. He has secured over RM 900,000 in funded projects with publications indexed in Scopus, Web of Science, and Google Scholar, serves on international journal editorial boards, and contributes to the Institution of Mechanical Engineers (UK) and the Engineering Accreditation Council Malaysia.",
+    name: "Mr. Kamarul Sahrin Said",
+    initials: "KS",
+    title: "Senior Operations Manager",
+    affiliation: "Intel, Malaysia",
+    focus: "Global Hardware Manufacturing & Test Engineering",
+    bio: "Kamarul Sahrin Said received his B.E. in Electrical Engineering from the University of Illinois at Urbana-Champaign, USA in 1993. He is a senior technical leader with more than twenty years of experience across Motorola, Intel, Cisco, and Altera Corporation in product development, hardware design, new factory start-up, manufacturing and test engineering, quality management, and global supply chain operations in Malaysia and China.",
   },
 ];
 
 export const registrationNotes = [
-  "An 8% government Sales and Service Tax (SST) will be added to the invoice.",
-  "Only one additional paper qualifies for a 50% discount for the same registering and presenting author.",
-  "Registration fees include conference proceedings, lunches, souvenirs, and access to all technical sessions.",
-  "Fees do not include accommodation, visa application fees, or transportation.",
-  "At least one author for each accepted final paper must pre-register.",
-  "All payments made are non-refundable.",
+  "IEEE Member — Full Conference / Main Conference / Workshop: Student $250 / $200 / $150 (INR 7,000 / 6,000 / 5,000); Professional $350 / $300 / $250 (INR 8,000 / 7,000 / 6,000); Industry $450 / $400 / $350 (INR 9,000 / 8,000 / 7,000).",
+  "IEEE Non-Member — Full Conference / Main Conference / Workshop: Student $350 / $250 / $200 (INR 8,000 / 7,000 / 6,000); Professional $450 / $400 / $350 (INR 9,000 / 8,000 / 7,000); Industry $550 / $500 / $450 (INR 10,000 / 9,000 / 8,000).",
+  "Attendee (Non-Author): Full Conference $150 (INR 3,000), Main Conference $150 (INR 2,000), Workshop $100 (INR 2,000).",
+  "Registration fee includes conference kit/material, tea breaks, lunch, and Gala dinner (per Registration page); accommodation is not included (limited paid hostel accommodation available on prior request).",
+  "Payment may be made via Demand Draft (payable at Jaipur), NEFT, or Wire Transfer (Bank of India, Savings). Extra pages beyond 6 incur 500 INR / USD 50 per page.",
+  "At least one author must register and present each accepted paper for IEEE Xplore submission. Full-time student proof is required for student rates, and no refunds are permitted.",
+  "Soft copy submission (named with PAPER ID) is sent by track: Track I (icraie.cse@poornima.org), Track II (icraie.ece@poornima.org), Track III (icraie.ee@poornima.org).",
 ];
 
 export const sponsorTiers = [
   {
-    name: "Gold Sponsor",
-    amount: "RM 6,000",
+    name: "Gold Patron",
+    amount: "INR 200,000 (USD 3,000)",
     highlight: true,
     benefits: [
-      "Full-page company advertisement in the conference e-booklet for maximum exposure.",
-      "Two complimentary conference passes for representatives to attend all sessions.",
-      "Strategically located booth space with complete setup, including display board and furniture.",
-      "Company logo prominently featured across the conference booklet, website, banners, and posters.",
+      "Three free conference registrations and two tutorial registrations.",
+      "Acknowledgement in the General Chair's statement in the conference proceedings.",
+      "A coffee break designated as supported by your company.",
+      "Two stalls for exhibiting products.",
+      "One page coverage about the company in the middle of the Conference Souvenir.",
     ],
   },
   {
-    name: "Silver Sponsor",
-    amount: "RM 4,000",
+    name: "Silver Patron",
+    amount: "INR 100,000 (USD 1,500)",
     highlight: false,
     benefits: [
-      "Half-page company advertisement in the conference e-booklet for effective promotion.",
-      "One complimentary conference pass to access all sessions and network with attendees.",
-      "Well-positioned booth space with complete setup, including display board and furniture.",
-      "Company logo placement across the conference booklet, website, banners, and posters.",
+      "One free conference registration (in place of a one-day pass).",
+      "Acknowledgement in the General Chair's statement in the conference proceedings.",
+      "Listing of company name and logo on all conference and workshop proceedings.",
+      "Two stalls for exhibiting products and one page in the Conference Souvenir.",
     ],
   },
   {
-    name: "Bronze Sponsor",
-    amount: "RM 2,000",
+    name: "Bronze Patron",
+    amount: "INR 50,000 (USD 750)",
     highlight: false,
     benefits: [
-      "Basic booth setup with display board and furniture for showcasing products and brochures.",
-      "Company logo placement across the conference booklet, website, banners, and posters.",
+      "One free day pass.",
+      "Listing of company name and logo (if provided) on the conference website.",
+      "Acknowledgement in the General Chair's statement in the conference proceedings.",
+      "One stall for exhibiting products.",
     ],
   },
 ];
@@ -379,31 +355,28 @@ export const technicalCommittee = [
 ];
 
 export const venueInfo = {
-  name: "Taylor's University Lakeside Campus",
+  name: "Poornima College of Engineering, Jaipur",
   addressLines: [
-    "Taylor's University (Lakeside Campus)",
-    "No. 1, Jalan Taylor's",
-    "47500 Subang Jaya",
-    "Selangor Darul Ehsan, Malaysia",
+    "Poornima College of Engineering",
+    "ISI-6, RIICO Institutional Area, Goner Road",
+    "Sitapura, Jaipur – 302022",
+    "Rajasthan, India",
   ],
   description: [
-    "Taylor's University is a leading private university located in Subang Jaya, Selangor, Malaysia. Established in 1969, it has grown into one of the country's most prestigious institutions of higher learning, known for its strong emphasis on academic excellence, industry-focused education, and global outlook across business, engineering, computing, hospitality, design, and health sciences.",
-    "Recognized for its innovative teaching methods, strong industry partnerships, and vibrant campus life, Taylor's University consistently ranks among the top private universities in Malaysia and Southeast Asia.",
+    "Poornima College of Engineering (PCE), established in 2000, is the flagship institution of the Poornima Group of Colleges in Jaipur, Rajasthan, India. It offers seven B.Tech. programs (Computer Engineering, Electronics & Communication Engineering, Electrical Engineering, Electronics & Instrumentation Engineering, Information Technology, Mechanical Engineering, and Civil Engineering) along with two M.Tech. programs (Computer Engineering and VLSI Design).",
+    "ICRAIE 2020 is organized by Universiti Teknologi MARA (UiTM) Kedah Branch, Malaysia in collaboration with Poornima College of Engineering, Jaipur, with IEEE Delhi Section as technical and financial sponsor.",
   ],
   nearby: [
-    { place: "Sunway Lagoon Theme Park", distance: "3.1 km" },
-    { place: "Sunway Pyramid", distance: "3.6 km" },
-    { place: "Pavilion Bukit Jalil", distance: "11.2 km" },
-    { place: "Bukit Bintang Walkway", distance: "21.5 km" },
-    { place: "Petronas Twin Towers", distance: "25.5 km" },
+    { place: "Sanganer Airport (Jaipur International Airport)", distance: "~12 km" },
+    { place: "Durgapura Railway Station", distance: "~15 km" },
+    { place: "Sindhi Camp Bus Stand (NH-8, NH-11, NH-12)", distance: "~22 km" },
+    { place: "Jaipur Main Railway Station", distance: "~23 km" },
   ],
 };
 
 export const pastEvents = [
-  { year: "2023", label: "IEEE ICRAIE 2023", href: "https://fskmtech.com/icraie2023/" },
-  { year: "2021", label: "IEEE ICRAIE 2021", href: "https://icraie2021.wixsite.com/icraie2021/" },
-  { year: "2020", label: "IEEE ICRAIE 2020", href: "http://www.icraie.poornima.org/" },
-  { year: "2019", label: "IEEE ICRAIE 2019", href: "https://icraie19.wixsite.com/icraie2019" },
-  { year: "2016", label: "IEEE ICRAIE 2016", href: "https://icraie.poornima.org/ICRAIE2016/" },
-  { year: "2014", label: "IEEE ICRAIE 2014", href: "https://icraie.poornima.org/ICRAIE2014/" },
+  { year: "2019", label: "ICRAIE 2019", href: "http://icraie.poornima.org/ICRAIE2019/index.html" },
+  { year: "2018", label: "ICRAIE 2018", href: "http://icraie.poornima.org/ICRAIE2018/index.html" },
+  { year: "2016", label: "ICRAIE 2016", href: "http://icraie.poornima.org/ICRAIE2016/index.html" },
+  { year: "2014", label: "ICRAIE 2014", href: "http://icraie.poornima.org/ICRAIE2014/index.html" },
 ];

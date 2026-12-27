@@ -4,7 +4,7 @@ import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Program Booklet",
-  description: "Download or preview the official ICRAIE 2025 program e-booklet.",
+  description: "Reference link for the ICRAIE 2020 conference website.",
 };
 
 export default function ProgramBookletPage() {
@@ -13,14 +13,14 @@ export default function ProgramBookletPage() {
       <PageHeader
         eyebrow="Conference"
         title="Program Booklet"
-        description="Official ICRAIE 2025 e-booklet containing program schedules, keynotes, and session listings."
+        description="Access the official ICRAIE 2020 conference information portal hosted by Poornima College of Engineering."
       />
 
       <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
         <div className="flex flex-col justify-between gap-4 rounded-lg border border-slate-200 bg-slate-50 p-5 sm:flex-row sm:items-center">
           <div>
             <p className="text-sm font-semibold text-navy-900">
-              ICRAIE e-booklet for PUBLIC.pdf
+              icraie.poornima.org (ICRAIE 2020)
             </p>
             <p className="text-xs text-slate-500">Hosted on Google Drive</p>
           </div>
@@ -37,7 +37,7 @@ export default function ProgramBookletPage() {
         <div className="mt-6 overflow-hidden rounded-lg border border-slate-200 bg-slate-100">
           <iframe
             src={siteConfig.links.programBookletPreview}
-            title="ICRAIE 2025 Program Booklet"
+            title="ICRAIE 2020 Conference Website"
             className="h-[680px] w-full"
           />
         </div>

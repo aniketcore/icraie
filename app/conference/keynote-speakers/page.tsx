@@ -4,7 +4,7 @@ import { keynoteSpeakers } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Keynote Speakers",
-  description: "Distinguished keynote speakers for ICRAIE 2025.",
+  description: "Distinguished keynote speakers for ICRAIE 2020.",
 };
 
 export default function KeynoteSpeakersPage() {
@@ -13,7 +13,7 @@ export default function KeynoteSpeakersPage() {
       <PageHeader
         eyebrow="Conference"
         title="Keynote Speakers"
-        description="Meet the distinguished academic leaders delivering keynote addresses at ICRAIE 2025."
+        description="Meet the distinguished academic and industry leaders delivering keynote addresses at ICRAIE 2020."
       />
 
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">

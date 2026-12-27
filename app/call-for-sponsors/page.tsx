@@ -5,7 +5,7 @@ import { siteConfig, sponsorTiers } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Call for Sponsors",
-  description: "Sponsorship packages and opportunities for ICRAIE 2025.",
+  description: "Sponsorship packages and opportunities for ICRAIE 2020.",
 };
 
 export default function CallForSponsorsPage() {
@@ -14,7 +14,7 @@ export default function CallForSponsorsPage() {
       <PageHeader
         eyebrow="Partnerships"
         title="Call for Sponsors"
-        description="Connect your organization with researchers, educators, and industry leaders at ICRAIE 2025."
+        description="Connect your organization with researchers, educators, and industry leaders at ICRAIE 2020. Platinum Patron (INR 300,000 / USD 4,500) is also available."
       />
 
       <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
@@ -22,7 +22,7 @@ export default function CallForSponsorsPage() {
           <p>
             Sponsoring {siteConfig.shortName} offers a valuable opportunity to engage with
             professionals and experts from academia, government agencies, research institutions,
-            and industry worldwide. The conference expects approximately 100 delegates across
+            and industry worldwide. Organized with 25% financial and technical sponsorship by IEEE Delhi Section, the conference spans Electrical, Electronics, and Computer Engineering across
             engineering and technology disciplines.
           </p>
           <p>

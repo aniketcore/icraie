@@ -111,16 +111,16 @@ export default function HomePage() {
               Welcome to {siteConfig.shortName}
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              The 2025 9th International Conference on Recent Advances and Innovations in
+              The 2020 4th International Conference and Workshops on Recent Advances and Innovations in
               Engineering ({siteConfig.shortName} &ndash; {siteConfig.ieeeRecord}) brings
               together leading academic scientists, researchers, practitioners, and educators to
               exchange research findings and discuss practical innovations across engineering
               disciplines.
             </p>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              Organized by Taylor&apos;s University, Malaysia in collaboration with Poornima
+              Organized by Universiti Teknologi MARA (UiTM) Kedah Branch, Malaysia in collaboration with Poornima
               College of Engineering, Jaipur, Rajasthan, India, and technically sponsored by the
-              IEEE Robotics and Automation Society (RAS) Malaysia Chapter, the conference takes
+              IEEE Delhi Section as technical and financial sponsor, the conference takes
               place on {siteConfig.dates} at {siteConfig.venueShort}, {siteConfig.city}, under
               the theme <em>&ldquo;{siteConfig.theme}&rdquo;</em>.
             </p>
@@ -181,7 +181,7 @@ export default function HomePage() {
               Conference Topics
             </h2>
             <p className="mt-2 text-sm leading-6 text-slate-600">
-              Submissions are welcome across the following eight technical tracks.
+              Submissions are welcome across the three main engineering tracks plus parallel workshops and tutorials.
             </p>
           </div>
 
@@ -250,20 +250,19 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* About Kuala Lumpur */}
+      {/* About Jaipur */}
       <section className="border-t border-slate-200 bg-slate-50">
         <div className="mx-auto max-w-6xl px-4 py-16 sm:px-6">
           <div className="max-w-3xl">
             <h2 className="text-2xl font-bold tracking-tight text-navy-900">
-              About Kuala Lumpur
+              About Jaipur
             </h2>
             <p className="mt-4 text-base leading-7 text-slate-600">
-              Kuala Lumpur, the dynamic capital of Malaysia, harmoniously blends tradition and
-              modernity. Alongside the iconic Petronas Twin Towers stands Merdeka 118, the
-              second tallest building in the world—reflecting the city&apos;s spirit of progress
-              and innovation. Beyond its skyline, Kuala Lumpur is celebrated for its cultural
-              diversity, where Malay, Chinese, and Indian influences come together across
-              heritage landmarks, festivals, and cuisine.
+              Founded in AD 1727 by Sawai Jai Singh II, Jaipur—the capital of Rajasthan—is
+              popularly known as the Pink City for its broad avenues, spacious gardens, and
+              distinctive pink-toned stone architecture. Laid out in the traditional nine-grid
+              pattern centered on the City Palace, Jaipur is renowned for its forts, palaces,
+              blue pottery, jewellery, and rich cultural heritage.
             </p>
             <div className="mt-5">
               <Link href="/venue" className="text-sm font-medium text-brand-700 hover:underline">

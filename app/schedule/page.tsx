@@ -4,19 +4,19 @@ import { PageHeader } from "@/components/PageHeader";
 
 export const metadata: Metadata = {
   title: "Schedule",
-  description: "Two-day program schedule for ICRAIE 2025.",
+  description: "Three-day program overview for ICRAIE 2020.",
 };
 
 const days = [
   {
-    day: "Day 1",
-    date: "23 August 2025",
-    note: "Detailed Day 1 session timetable was embedded as an image on the previous site. Add finalized opening ceremony, keynote, and parallel track slots here.",
+    day: "Days 1–2",
+    date: "1 – 2 December 2020",
+    note: "Main conference plenary keynotes (Prof. Maria Ganzha, Prof. Rajkumar Buyya, Prof. Paweł Gepner, Mr. Kamarul Sahrin Said), oral track sessions (15 min + 3–5 min Q&A), and A3 poster presentations across CS/IT, ECE, and EE.",
   },
   {
-    day: "Day 2",
-    date: "24 August 2025",
-    note: "Detailed Day 2 session timetable was embedded as an image on the previous site. Add finalized keynote, technical sessions, and closing ceremony slots here.",
+    day: "Day 3 (Workshops)",
+    date: "3 December 2020",
+    note: "All one-day workshops (6–7 hours) run in parallel on 3 December 2020 alongside half-day/full-day tutorials (Big Data, SDN/NFV, Smart City, Smart Grid, Renewable Energy, Hardware Security, and more).",
   },
 ];
 
@@ -26,7 +26,7 @@ export default function SchedulePage() {
       <PageHeader
         eyebrow="Conference"
         title="Schedule"
-        description="Overview of the two-day conference program on 23 and 24 August 2025."
+        description="Overview of the three-day conference program from 1 to 3 December 2020."
       />
 
       <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">

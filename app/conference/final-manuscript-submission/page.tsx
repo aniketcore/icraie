@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Final Manuscript Submission",
-  description: "Camera-ready manuscript preparation checklist for accepted ICRAIE 2025 papers.",
+  description: "Camera-ready manuscript preparation checklist for accepted ICRAIE 2020 papers.",
 };
 
 const steps = [
@@ -66,7 +66,7 @@ export default function FinalManuscriptSubmissionPage() {
         </div>
 
         <p className="mt-8 text-xs text-slate-500">
-          Final paper submission deadline: <strong>31 July 2025</strong>.
+          Camera-ready paper submission deadline: <strong>30 October 2020</strong> (PDF eXpress Conference ID: <strong>51050XP</strong>).
         </p>
       </section>
     </>
