@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" fill="none" role="img" aria-label="Architectural illustration of the Zurich Symposium Campus and Alpine horizon">
+  <defs>
+    <pattern id="draftGrid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M 32 0 L 0 0 0 32" fill="none" stroke="#D4A853" stroke-opacity="0.12" stroke-width="0.75"/>
+    </pattern>
+    <pattern id="diagonalHatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#071426" stroke-opacity="0.18" stroke-width="1.5"/>
+    </pattern>
+  </defs>
+
+  <!-- Flat Deep Midnight Sky -->
+  <rect width="960" height="430" fill="#071426"/>
+  <rect width="960" height="430" fill="url(#draftGrid)"/>
+
+  <!-- Geometric Celestial Sun / Orbit Rings -->
+  <circle cx="760" cy="145" r="110" stroke="#D4A853" stroke-opacity="0.22" stroke-width="1" stroke-dasharray="4 4"/>
+  <circle cx="760" cy="145" r="68" stroke="#D4A853" stroke-opacity="0.35" stroke-width="1"/>
+  <circle cx="760" cy="145" r="28" fill="#D4A853"/>
+
+  <!-- Flat Layered Swiss Alps -->
+  <path d="M0 390 L95 318 L175 352 L285 275 L370 338 L465 292 L555 348 L675 268 L790 330 L880 288 L960 328 L960 430 L0 430 Z" fill="#0D213F"/>
+  <path d="M0 410 L130 355 L220 385 L340 330 L445 375 L575 322 L695 368 L825 325 L960 365 L960 440 L0 440 Z" fill="#132D52"/>
+
+  <!-- Flat Alabaster Plaza -->
+  <rect x="0" y="430" width="960" height="210" fill="#EAE6DC"/>
+  <g stroke="#071426" stroke-width="0.9" stroke-opacity="0.25">
+    <line x1="480" y1="430" x2="480" y2="640"/>
+    <line x1="360" y1="430" x2="180" y2="640"/>
+    <line x1="600" y1="430" x2="780" y2="640"/>
+    <line x1="240" y1="430" x2="-40" y2="640"/>
+    <line x1="720" y1="430" x2="1000" y2="640"/>
+    <line x1="0" y1="468" x2="960" y2="468"/>
+    <line x1="0" y1="514" x2="960" y2="514"/>
+    <line x1="0" y1="572" x2="960" y2="572"/>
+  </g>
+
+  <!-- Left Limestone Wing (Flat Screenprint Layers) -->
+  <rect x="88" y="210" width="312" height="220" fill="#F4F1EA"/>
+  <rect x="88" y="196" width="312" height="14" fill="#D4CFC4"/>
+  <rect x="80" y="190" width="328" height="7" fill="#B8B1A3"/>
+
+  <!-- Colonnade Pillars -->
+  <g fill="#FFFFFF" stroke="#071426" stroke-width="1.2">
+    <rect x="112" y="232" width="18" height="198"/>
+    <rect x="156" y="232" width="18" height="198"/>
+    <rect x="200" y="232" width="18" height="198"/>
+    <rect x="244" y="232" width="18" height="198"/>
+    <rect x="288" y="232" width="18" height="198"/>
+    <rect x="332" y="232" width="18" height="198"/>
+  </g>
+  <!-- Shadowed Windows -->
+  <g fill="#0D213F">
+    <rect x="134" y="248" width="18" height="44"/>
+    <rect x="178" y="248" width="18" height="44"/>
+    <rect x="222" y="248" width="18" height="44"/>
+    <rect x="266" y="248" width="18" height="44"/>
+    <rect x="310" y="248" width="18" height="44"/>
+    <rect x="134" y="316" width="18" height="58"/>
+    <rect x="178" y="316" width="18" height="58"/>
+    <rect x="222" y="316" width="18" height="58"/>
+    <rect x="266" y="316" width="18" height="58"/>
+    <rect x="310" y="316" width="18" height="58"/>
+  </g>
+
+  <!-- Central Modernist Steel & Glass Atrium -->
+  <rect x="400" y="148" width="248" height="282" fill="#1B3B66"/>
+  <rect x="454" y="320" width="140" height="110" fill="#D4A853" fill-opacity="0.28"/>
+  <polygon points="402,150 475,150 402,285" fill="#FFFFFF" fill-opacity="0.1"/>
+  <g stroke="#071426" stroke-width="2.2">
+    <rect x="400" y="148" width="248" height="282" fill="none"/>
+    <line x1="449.6" y1="148" x2="449.6" y2="430"/>
+    <line x1="499.2" y1="148" x2="499.2" y2="430"/>
+    <line x1="548.8" y1="148" x2="548.8" y2="430"/>
+    <line x1="598.4" y1="148" x2="598.4" y2="430"/>
+    <line x1="400" y1="204" x2="648" y2="204"/>
+    <line x1="400" y1="260" x2="648" y2="260"/>
+    <line x1="400" y1="316" x2="648" y2="316"/>
+    <line x1="400" y1="372" x2="648" y2="372"/>
+  </g>
+
+  <!-- Right Limestone Pavilion -->
+  <rect x="648" y="226" width="224" height="204" fill="#DDD7CA"/>
+  <rect x="648" y="226" width="224" height="204" fill="url(#diagonalHatch)"/>
+  <rect x="648" y="214" width="232" height="12" fill="#B8B1A3"/>
+  <rect x="668" y="254" width="184" height="36" fill="#071426"/>
+  <rect x="668" y="314" width="184" height="36" fill="#071426"/>
+  <g stroke="#D4A853" stroke-width="1.2">
+    <line x1="714" y1="254" x2="714" y2="290"/>
+    <line x1="760" y1="254" x2="760" y2="290"/>
+    <line x1="806" y1="254" x2="806" y2="290"/>
+    <line x1="714" y1="314" x2="714" y2="350"/>
+    <line x1="760" y1="314" x2="760" y2="350"/>
+    <line x1="806" y1="314" x2="806" y2="350"/>
+  </g>
+
+  <!-- Grand Entrance Steps -->
+  <rect x="376" y="430" width="296" height="8" fill="#D4CFC4"/>
+  <rect x="366" y="438" width="316" height="8" fill="#B8B1A3"/>
+  <rect x="356" y="446" width="336" height="8" fill="#9E9789"/>
+
+  <!-- Imperial Crimson Banners -->
+  <rect x="418" y="168" width="20" height="78" fill="#B81D48"/>
+  <rect x="610" y="168" width="20" height="78" fill="#B81D48"/>
+  <circle cx="428" cy="190" r="4" fill="#D4A853"/>
+  <circle cx="620" cy="190" r="4" fill="#D4A853"/>
+
+  <!-- Architectural Scale Annotations -->
+  <g stroke="#D4A853" stroke-opacity="0.55" stroke-width="1">
+    <line x1="88" y1="118" x2="88" y2="180"/>
+    <line x1="872" y1="118" x2="872" y2="205"/>
+    <line x1="88" y1="128" x2="872" y2="128" stroke-dasharray="4 4"/>
+  </g>
+  <text x="480" y="116" text-anchor="middle" fill="#E5C07B" font-family="monospace" font-size="11" letter-spacing="3">47.4084° N, 8.5074° E · ZÜRICH HÖNGGERBERG</text>
+</svg>
