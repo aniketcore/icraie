@@ -141,6 +141,7 @@ export const keynoteSpeakers = [
   {
     name: "Prof. Maria Ganzha",
     initials: "MG",
+    photo: "/images/poornima/prof-maria-ganzha.jpg",
     title: "Associate Professor & Tutorial Chair",
     affiliation: "Warsaw University of Technology, Poland",
     focus: "Semantic Technologies & IoT Interoperability",
@@ -149,6 +150,7 @@ export const keynoteSpeakers = [
   {
     name: "Prof. Rajkumar Buyya",
     initials: "RB",
+    photo: "/images/poornima/prof-rajkumar-buyya.jpg",
     title: "Redmond Barry Distinguished Professor & Director, CLOUDS Lab",
     affiliation: "University of Melbourne, Australia",
     focus: "Cloud Computing & Distributed Systems",
@@ -157,6 +159,7 @@ export const keynoteSpeakers = [
   {
     name: "Prof. Paweł Gepner",
     initials: "PG",
+    photo: "/images/poornima/prof-pawel-gepner.jpg",
     title: "Platform Architect, High Performance Computing",
     affiliation: "Intel, France",
     focus: "High Performance Computing & Server Architecture",
@@ -165,6 +168,7 @@ export const keynoteSpeakers = [
   {
     name: "Mr. Kamarul Sahrin Said",
     initials: "KS",
+    photo: "/images/poornima/mr-kamarul-sahrin-said.jpg",
     title: "Senior Operations Manager",
     affiliation: "Intel, Malaysia",
     focus: "Global Hardware Manufacturing & Test Engineering",

@@ -24,8 +24,12 @@ export default function KeynoteSpeakersPage() {
               className="rounded-lg border border-slate-200 bg-white p-6 sm:p-8"
             >
               <div className="flex flex-col gap-5 sm:flex-row sm:items-start">
-                <div className="flex h-16 w-16 shrink-0 items-center justify-center rounded-full bg-brand-50 text-lg font-bold text-brand-700">
-                  {speaker.initials}
+                <div className="h-16 w-16 shrink-0 overflow-hidden rounded-full bg-brand-50">
+                  <img
+                    src={speaker.photo}
+                    alt={speaker.name}
+                    className="h-full w-full object-cover object-top"
+                  />
                 </div>
                 <div className="min-w-0 flex-1">
                   <h2 className="text-xl font-bold text-navy-900">{speaker.name}</h2>

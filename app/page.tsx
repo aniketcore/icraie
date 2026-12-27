@@ -237,8 +237,12 @@ export default function HomePage() {
               href="/conference/keynote-speakers"
               className="group rounded-lg border border-slate-200 bg-white p-5 transition-colors hover:border-brand-700/40 hover:bg-slate-50"
             >
-              <div className="flex h-11 w-11 items-center justify-center rounded-full bg-brand-50 text-sm font-bold text-brand-700">
-                {speaker.initials}
+              <div className="h-11 w-11 overflow-hidden rounded-full bg-brand-50">
+                <img
+                  src={speaker.photo}
+                  alt={speaker.name}
+                  className="h-full w-full object-cover object-top"
+                />
               </div>
               <h3 className="mt-4 text-sm font-semibold text-navy-900 group-hover:text-brand-700">
                 {speaker.name}
@@ -289,6 +293,19 @@ export default function HomePage() {
                 <p className="mt-1 text-xs text-slate-600">{org.location}</p>
               </div>
             ))}
+          </div>
+
+          <div className="mt-8 flex flex-wrap items-center justify-center gap-8 border-t border-slate-100 pt-8">
+            <img
+              src="/images/poornima/sponsor-ieee-pce.png"
+              alt="IEEE Delhi Section and Poornima College of Engineering"
+              className="h-14 w-auto object-contain"
+            />
+            <img
+              src="/images/poornima/sponsor-societies.png"
+              alt="IEI, ISTE, and ISLE"
+              className="h-14 w-auto object-contain"
+            />
           </div>
         </div>
       </section>

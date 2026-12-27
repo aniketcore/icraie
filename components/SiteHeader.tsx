@@ -39,9 +39,11 @@ export function SiteHeader() {
         className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6"
       >
         <Link href="/" className="flex items-center gap-2.5 shrink-0">
-          <span className="flex h-8 w-8 items-center justify-center rounded-md bg-navy-900 text-xs font-bold tracking-wider text-white">
-            IC
-          </span>
+          <img
+            src="/images/poornima/pce-logo.png"
+            alt="Poornima College of Engineering logo"
+            className="h-9 w-9 rounded-sm object-contain"
+          />
           <span className="flex flex-col leading-tight">
             <span className="text-sm font-bold tracking-tight text-navy-900">
               {siteConfig.shortName}

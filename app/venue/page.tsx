@@ -20,6 +20,11 @@ export default function VenuePage() {
         <div className="grid gap-10 lg:grid-cols-3">
           <div className="space-y-4 lg:col-span-2">
             <h2 className="text-2xl font-bold text-navy-900">{venueInfo.name}</h2>
+            <img
+              src="/images/poornima/featured-campus.jpg"
+              alt="Poornima Campus, Jaipur"
+              className="w-full rounded-lg border border-slate-200 object-cover"
+            />
             {venueInfo.description.map((paragraph) => (
               <p key={paragraph} className="text-sm leading-7 text-slate-600 sm:text-base">
                 {paragraph}
@@ -71,6 +76,14 @@ export default function VenuePage() {
               >
                 Open in Google Maps
               </a>
+            </div>
+
+            <div className="overflow-hidden rounded-lg border border-slate-200 bg-white">
+              <img
+                src="/images/poornima/road-map.jpg"
+                alt="Road map to Poornima Foundation, Jaipur"
+                className="w-full object-contain"
+              />
             </div>
           </aside>
         </div>
