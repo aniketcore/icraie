@@ -13,6 +13,7 @@ export interface KeynoteSpeaker {
   country: string;
   initials: string;
   institutionCode: string;
+  photo?: string;
   accentTone: "navy" | "crimson" | "slate" | "ochre";
   disciplinePattern: "kinematics" | "control" | "perception" | "ethics";
   talkTitle: string;
@@ -127,6 +128,7 @@ export const KEYNOTE_SPEAKERS: KeynoteSpeaker[] = [
     country: "Poland",
     initials: "MG",
     institutionCode: "WUT · PL",
+    photo: "/images/poornima/prof-maria-ganzha.jpg",
     accentTone: "navy",
     disciplinePattern: "kinematics",
     talkTitle: "Keynote Address — Semantic Technologies & IoT Interoperability",
@@ -144,6 +146,7 @@ export const KEYNOTE_SPEAKERS: KeynoteSpeaker[] = [
     country: "Australia",
     initials: "RB",
     institutionCode: "UMELB · AU",
+    photo: "/images/poornima/prof-rajkumar-buyya.jpg",
     accentTone: "crimson",
     disciplinePattern: "control",
     talkTitle: "Keynote Address — Cloud Computing & Distributed Systems",
@@ -161,6 +164,7 @@ export const KEYNOTE_SPEAKERS: KeynoteSpeaker[] = [
     country: "France",
     initials: "PG",
     institutionCode: "INTEL · FR",
+    photo: "/images/poornima/prof-pawel-gepner.jpg",
     accentTone: "slate",
     disciplinePattern: "perception",
     talkTitle: "Keynote Address — High Performance Computing Architectures",
@@ -178,6 +182,7 @@ export const KEYNOTE_SPEAKERS: KeynoteSpeaker[] = [
     country: "Malaysia",
     initials: "KS",
     institutionCode: "INTEL · MY",
+    photo: "/images/poornima/mr-kamarul-sahrin-said.jpg",
     accentTone: "ochre",
     disciplinePattern: "ethics",
     talkTitle: "Keynote Address — Global Hardware Manufacturing & Test Excellence",

@@ -46,6 +46,7 @@ export function KeynoteSection() {
               <SpeakerMonographPlate
                 initials={speaker.initials}
                 institutionCode={speaker.institutionCode}
+                photo={speaker.photo}
                 accentTone={speaker.accentTone}
                 disciplinePattern={speaker.disciplinePattern}
               />

@@ -204,7 +204,7 @@ export function ConferencePageClient() {
               <div className="lg:col-span-6">
                 <figure className="relative border-2 border-[#D4A853] bg-[#040C18] p-2.5 rounded-sm">
                   <img
-                    src="/images/hero-zurich.svg"
+                    src="/images/poornima/featured-campus.jpg"
                     alt="ICRAIE 2020 Symposium Illustration — Poornima College of Engineering, Jaipur"
                     className="w-full h-auto block rounded-sm"
                   />
@@ -595,7 +595,7 @@ export function ConferencePageClient() {
               <div className="lg:col-span-6 space-y-4">
                 <figure className="border-2 border-[#071426] bg-[#071426] p-2.5 rounded-sm">
                   <img
-                    src="/images/venue-auditorium.svg"
+                    src="/images/poornima/road-map.jpg"
                     alt="Auditorium illustration for ICRAIE 2020 at Poornima College of Engineering"
                     className="w-full h-auto block rounded-sm"
                   />

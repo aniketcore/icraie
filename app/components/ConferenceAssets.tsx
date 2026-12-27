@@ -2,29 +2,18 @@ import React from "react";
 
 export function ConferenceCrest({ className = "w-10 h-10" }: { className?: string }) {
   return (
-    <svg
-      className={className}
-      viewBox="0 0 64 64"
-      fill="none"
-      xmlns="http://www.w3.org/2000/svg"
-      role="img"
-      aria-label="ICRAIE 2020 Official Conference Seal"
-    >
-      <circle cx="32" cy="32" r="30" fill="#071426" stroke="#D4A853" strokeWidth="2.2" />
-      <circle cx="32" cy="32" r="25" stroke="#B81D48" strokeWidth="1.2" strokeDasharray="3 2" />
-      <path d="M32 12 L46 46 L32 38 L18 46 Z" stroke="#FFFFFF" strokeWidth="1.6" fill="none" strokeLinejoin="round" />
-      <circle cx="32" cy="27" r="5" fill="#B81D48" stroke="#D4A853" strokeWidth="1.5" />
-      <line x1="32" y1="9" x2="32" y2="15" stroke="#D4A853" strokeWidth="1.5" />
-      <line x1="13" y1="32" x2="19" y2="32" stroke="#D4A853" strokeWidth="1.5" />
-      <line x1="45" y1="32" x2="51" y2="32" stroke="#D4A853" strokeWidth="1.5" />
-      <path d="M15 42 C18 50, 25 54, 32 54 C39 54, 46 50, 49 42" stroke="#D4A853" strokeWidth="1.5" strokeLinecap="round" />
-    </svg>
+    <img
+      src="/images/poornima/pce-logo.png"
+      alt="Poornima College of Engineering — ICRAIE 2020 Seal"
+      className={`${className} rounded-full bg-white p-0.5 object-contain border border-[#D4A853]`}
+    />
   );
 }
 
 interface SpeakerPlateProps {
   initials: string;
   institutionCode: string;
+  photo?: string;
   accentTone: "navy" | "crimson" | "slate" | "ochre";
   disciplinePattern: "kinematics" | "control" | "perception" | "ethics";
 }
@@ -32,6 +21,7 @@ interface SpeakerPlateProps {
 export function SpeakerMonographPlate({
   initials,
   institutionCode,
+  photo,
   accentTone,
   disciplinePattern,
 }: SpeakerPlateProps) {
@@ -125,6 +115,19 @@ export function SpeakerMonographPlate({
           {institutionCode}
         </text>
       </svg>
+
+      {photo && (
+        <div
+          className="absolute left-1/2 top-[48.9%] h-[37%] aspect-square -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-full border-2 bg-[#071426]"
+          style={{ borderColor: palette.gold }}
+        >
+          <img
+            src={photo}
+            alt={institutionCode}
+            className="h-full w-full object-cover object-top"
+          />
+        </div>
+      )}
     </div>
   );
 }
