@@ -55,10 +55,10 @@ export function ConferenceHeader({ onOpenSubmit }: ConferenceHeaderProps) {
             <ConferenceCrest className="w-10 h-10 shrink-0 transition-transform group-hover:scale-105" />
             <div className="leading-tight">
               <div className="font-serif-display text-lg font-semibold tracking-tight text-white group-hover:text-[#E5C07B] transition-colors">
-                ICRAIE 2027
+                ICRAIE 2020
               </div>
               <div className="text-[11px] text-[#94A3B8] hidden sm:block">
-                Robotics, Automation &amp; Intelligent Engineering
+                Recent Advances &amp; Innovations in Engineering
               </div>
             </div>
           </a>

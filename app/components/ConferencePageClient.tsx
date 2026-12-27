@@ -25,12 +25,12 @@ import {
   UsersIcon,
 } from "./Icons";
 
-type Currency = "CHF" | "EUR" | "USD";
+type Currency = "USD" | "EUR" | "INR";
 
 const CURRENCY_RATES: Record<Currency, { symbol: string; mult: number }> = {
-  CHF: { symbol: "CHF", mult: 1 },
-  EUR: { symbol: "€", mult: 1.06 },
-  USD: { symbol: "$", mult: 1.14 },
+  USD: { symbol: "$", mult: 1 },
+  EUR: { symbol: "€", mult: 0.92 },
+  INR: { symbol: "₹", mult: 74 },
 };
 
 function convertFee(chfString: string, currency: Currency): string {
@@ -38,37 +38,37 @@ function convertFee(chfString: string, currency: Currency): string {
   if (Number.isNaN(num)) return chfString;
   const { symbol, mult } = CURRENCY_RATES[currency];
   const converted = Math.round((num * mult) / 5) * 5;
-  return currency === "CHF" ? `CHF ${converted}` : `${symbol}${converted}`;
+  return `${symbol}${converted}`;
 }
 
 const CAMPUS_HALLS = [
   {
-    id: "hg-f30",
-    name: "Auditorium Maximum (HG F 30)",
-    capacity: "520 Seats",
-    purpose: "Plenary Keynotes, Opening Ceremony & Best Paper Awards",
-    equipment: "Dual 4K Laser Projection · Simultaneous Translation · Livestream Studio",
+    id: "main-auditorium",
+    name: "Main Auditorium · PCE Jaipur",
+    capacity: "Plenary",
+    purpose: "Opening Ceremony, Keynote Lectures & Valedictory Session",
+    equipment: "ISI-6, RIICO Institutional Area, Goner Road, Sitapura, Jaipur 302022",
   },
   {
-    id: "hg-e3",
-    name: "Lecture Halls (HG E 3 – E 7)",
-    capacity: "160 Seats Each",
-    purpose: "Parallel Technical Paper Sessions (Tracks I–IV)",
-    equipment: "Hybrid Conferencing · Document Cameras · Acoustic Oak Baffles",
+    id: "track-halls",
+    name: "Track Halls (CS/IT, ECE, EE)",
+    capacity: "3 Tracks",
+    purpose: "Oral Presentations (15 min talk + 3–5 min Q&A)",
+    equipment: "icraie.cse@poornima.org · icraie.ece@poornima.org · icraie.ee@poornima.org",
   },
   {
-    id: "arena",
-    name: "Robotics & Mechatronics Arena",
-    capacity: "400 m² Floor",
-    purpose: "Live Hardware Demonstrations & Interactive Poster Sessions",
-    equipment: "Motion-Capture Truss · 3-Phase Industrial Power · Safety Netting",
+    id: "poster-area",
+    name: "Poster & Exhibition Area",
+    capacity: "A3 Posters",
+    purpose: "Poster Presentations (3–4 A3 size posters) & Sponsor Stalls",
+    equipment: "Bronze, Silver, Gold & Platinum Patron Display Stalls",
   },
   {
-    id: "terrace",
-    name: "Dozenfoyer & Alpine Terrace",
-    capacity: "350 Guests",
-    purpose: "Welcome Reception, Espresso Breaks & Industry Exhibition",
-    equipment: "24 Exhibition Booths · Panoramic Limmat Valley Overlook",
+    id: "workshops",
+    name: "Workshop & Tutorial Rooms",
+    capacity: "Dec 3, 2020",
+    purpose: "One-Day Workshops (6–7 hrs) & Half/Full-Day Tutorials",
+    equipment: "icraie.wschair@poornima.org · icraie.tutorialchair@poornima.edu.in",
   },
 ];
 
@@ -86,12 +86,12 @@ export function ConferencePageClient() {
   const [submitModalOpen, setSubmitModalOpen] = useState(false);
   const [activeTrackId, setActiveTrackId] = useState(RESEARCH_TRACKS[0].id);
   const [activeHallId, setActiveHallId] = useState(CAMPUS_HALLS[0].id);
-  const [currency, setCurrency] = useState<Currency>("CHF");
+  const [currency, setCurrency] = useState<Currency>("USD");
   const [registeredNotice, setRegisteredNotice] = useState<string | null>(null);
   const [countdown, setCountdown] = useState({ days: 291, hours: 9, mins: 42 });
 
   useEffect(() => {
-    const target = new Date("2027-10-14T09:00:00+02:00").getTime();
+    const target = new Date("2020-12-01T09:00:00+05:30").getTime();
     const update = () => {
       const diff = Math.max(0, target - Date.now());
       const days = Math.floor(diff / (1000 * 60 * 60 * 24));
@@ -135,7 +135,7 @@ export function ConferencePageClient() {
             aria-hidden="true"
             className="pointer-events-none select-none absolute -left-8 bottom-4 font-serif-display text-[160px] sm:text-[240px] font-bold leading-none text-white/[0.03] tracking-tighter"
           >
-            MMXXVII
+            MMXX
           </div>
 
           <div className="relative mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 pt-14 pb-24 sm:pt-20 sm:pb-28">
@@ -144,7 +144,7 @@ export function ConferencePageClient() {
               <div className="lg:col-span-6 space-y-6">
                 <div className="inline-flex items-center gap-2.5 border border-[#D4A853] bg-[#0D213F] px-3.5 py-1.5 rounded-sm text-xs font-semibold text-[#E5C07B]">
                   <span className="w-2 h-2 rounded-full bg-[#B81D48]" />
-                  <span>{CONFERENCE_META.edition} · Zurich, Switzerland</span>
+                  <span>{CONFERENCE_META.edition} · Jaipur, India</span>
                 </div>
 
                 <h1 className="font-serif-display text-4xl sm:text-5xl lg:text-6xl font-semibold text-white tracking-tight leading-[1.06]">
@@ -152,11 +152,11 @@ export function ConferencePageClient() {
                 </h1>
 
                 <p className="text-base sm:text-lg text-[#CBD5E1] leading-relaxed max-w-xl">
-                  Convening world-leading roboticists, control theorists, and systems architects at{" "}
+                  Organized by UiTM Kedah Branch, Malaysia in collaboration with{" "}
                   <span className="text-white font-semibold underline decoration-[#D4A853] underline-offset-4">
-                    ETH Hönggerberg
+                    Poornima College of Engineering
                   </span>{" "}
-                  to forge the next decade of certifiable autonomy and intelligent engineering.
+                  , Jaipur, Rajasthan, India under IEEE Conference Record #50510.
                 </p>
 
                 {/* Live Symposium Countdown Bar */}
@@ -205,16 +205,16 @@ export function ConferencePageClient() {
                 <figure className="relative border-2 border-[#D4A853] bg-[#040C18] p-2.5 rounded-sm">
                   <img
                     src="/images/hero-zurich.svg"
-                    alt="Architectural illustration of the ETH Hönggerberg Symposium Campus in Zurich"
+                    alt="ICRAIE 2020 Symposium Illustration — Poornima College of Engineering, Jaipur"
                     className="w-full h-auto block rounded-sm"
                   />
                   <figcaption className="px-3 pt-3 pb-1 flex flex-wrap items-center justify-between gap-2 text-xs text-[#CBD5E1]">
                     <span className="inline-flex items-center gap-1.5">
                       <MapPinIcon className="w-3.5 h-3.5 text-[#E5C07B]" />
-                      ETH Hönggerberg Campus · Zurich
+                      Poornima College of Engineering · Jaipur
                     </span>
                     <span className="font-mono text-[11px] text-[#E5C07B]">
-                      OCT 14–17, 2027 · XIV EDITION
+                      DEC 1–3, 2020 · IV EDITION
                     </span>
                   </figcaption>
                 </figure>
@@ -272,20 +272,19 @@ export function ConferencePageClient() {
                   Where Analytical Rigor Meets Embodied Intelligence
                 </h2>
                 <p className="text-base sm:text-lg text-[#2C3A4B] leading-relaxed">
-                  Since its inaugural convening in 2014, ICRAIE has stood as Europe’s premier forum
-                  for reproducible research uniting physical robotics, nonlinear control theory, and
-                  embedded machine intelligence. Rather than treating learning and classical
-                  mechatronics in isolation, the symposium champions systems with formal safety
-                  guarantees.
+                  Organized by Universiti Teknologi MARA (UiTM) Kedah Branch in collaboration with
+                  Poornima College of Engineering, Jaipur, Rajasthan, India, ICRAIE 2020 provides an
+                  international platform for researchers, academicians, and industry practitioners to
+                  share recent advances across CS/IT, ECE, and Electrical Engineering.
                 </p>
                 <p className="text-base text-[#2C3A4B] leading-relaxed">
                   Accepted manuscripts are published in the permanent{" "}
                   <strong className="font-semibold text-[#071426]">
                     {CONFERENCE_META.proceedingsPublisher}
                   </strong>{" "}
-                  and indexed across Scopus, EI Compendex, and Web of Science. Top-ranked papers receive
-                  fast-track invitations to the{" "}
-                  <em className="italic">European Journal of Intelligent Mechatronics</em>.
+                  for possible publication. Previous editions of ICRAIE (2014, 2016, 2018, 2019) were
+                  organized by Poornima College of Engineering &amp; Poornima University, Jaipur, with
+                  proceedings indexed and recognized internationally.
                 </p>
               </div>
 
@@ -299,19 +298,19 @@ export function ConferencePageClient() {
 
                 <dl className="grid grid-cols-2 gap-4">
                   <div className="bg-[#0D213F] border border-white/15 p-4 rounded-sm">
-                    <dt className="text-xs text-[#94A3B8]">2026 Acceptance</dt>
+                    <dt className="text-xs text-[#94A3B8]">Max Similarity</dt>
                     <dd className="font-serif-display text-3xl font-semibold text-white mt-0.5">
                       {CONFERENCE_META.acceptanceRate}
                     </dd>
                   </div>
                   <div className="bg-[#0D213F] border border-white/15 p-4 rounded-sm">
-                    <dt className="text-xs text-[#94A3B8]">Expected Delegates</dt>
+                    <dt className="text-xs text-[#94A3B8]">Main Tracks</dt>
                     <dd className="font-serif-display text-3xl font-semibold text-[#E5C07B] mt-0.5">
                       {CONFERENCE_META.expectedDelegates}
                     </dd>
                   </div>
                   <div className="bg-[#0D213F] border border-white/15 p-4 rounded-sm">
-                    <dt className="text-xs text-[#94A3B8]">Nations Represented</dt>
+                    <dt className="text-xs text-[#94A3B8]">Plenary Talks</dt>
                     <dd className="font-serif-display text-3xl font-semibold text-white mt-0.5">
                       {CONFERENCE_META.participatingCountries}
                     </dd>
@@ -326,11 +325,11 @@ export function ConferencePageClient() {
 
                 <div className="text-xs text-[#CBD5E1] space-y-1 pt-2 border-t border-white/10">
                   <p>
-                    <span className="font-semibold text-white">ISBN:</span>{" "}
+                    <span className="font-semibold text-white">IEEE Record:</span>{" "}
                     <span className="font-mono text-[#E5C07B]">{CONFERENCE_META.isbn}</span>
                   </p>
                   <p>
-                    <span className="font-semibold text-white">ISSN:</span>{" "}
+                    <span className="font-semibold text-white">PDF eXpress:</span>{" "}
                     <span className="font-mono text-[#E5C07B]">{CONFERENCE_META.issn}</span>
                   </p>
                 </div>
@@ -435,15 +434,15 @@ export function ConferencePageClient() {
                 <div className="mt-7 pt-5 border-t border-[#DEDAD0] grid sm:grid-cols-3 gap-4 text-xs">
                   <div className="bg-white border border-[#DEDAD0] p-3 rounded-sm">
                     <span className="font-bold text-[#071426] block">Full Papers</span>
-                    <span className="text-[#5A687A]">6–8 pages (IEEE 2-col)</span>
+                    <span className="text-[#5A687A]">4–6 pages (A4, IEEE format)</span>
                   </div>
                   <div className="bg-white border border-[#DEDAD0] p-3 rounded-sm">
-                    <span className="font-bold text-[#071426] block">Short Papers</span>
-                    <span className="text-[#5A687A]">4 pages (Work-in-progress)</span>
+                    <span className="font-bold text-[#071426] block">Extra Pages</span>
+                    <span className="text-[#5A687A]">500 INR / USD 50 per page</span>
                   </div>
                   <div className="bg-white border border-[#DEDAD0] p-3 rounded-sm">
-                    <span className="font-bold text-[#B81D48] block">Best Paper Prize</span>
-                    <span className="text-[#5A687A]">CHF 2,500 &amp; Medal</span>
+                    <span className="font-bold text-[#B81D48] block">Similarity Cap</span>
+                    <span className="text-[#5A687A]">Max 25% (Turnitin/iThenticate)</span>
                   </div>
                 </div>
               </div>
@@ -471,7 +470,7 @@ export function ConferencePageClient() {
               </div>
               <div className="inline-flex items-center gap-2 text-xs font-semibold text-[#E5C07B] bg-[#0D213F] border border-[#D4A853]/40 px-4 py-2 rounded-sm">
                 <UsersIcon className="w-4 h-4" />
-                <span>Supported by 140+ Technical Program Reviewers</span>
+                <span>Committees preserved from previous ICRAIE site</span>
               </div>
             </div>
 
@@ -507,13 +506,12 @@ export function ConferencePageClient() {
                   Registration &amp; Fee Schedule
                 </h2>
                 <p className="mt-3 text-base text-[#2C3A4B] leading-relaxed">
-                  Early-bird rates apply through August 15, 2027. Toggle display currency below to
-                  estimate international fees.
+                  International fees from ICRAIE 2020 (Registration deadline: November 15, 2020). Toggle currency below to estimate converted rates; exact Indian (INR) fees appear in Entitlements.
                 </p>
               </div>
 
               <div className="inline-flex items-center rounded-sm border-2 border-[#071426] overflow-hidden self-start">
-                {(["CHF", "EUR", "USD"] as Currency[]).map((cur) => (
+                {(["USD", "EUR", "INR"] as Currency[]).map((cur) => (
                   <button
                     key={cur}
                     type="button"
@@ -535,9 +533,9 @@ export function ConferencePageClient() {
                 <thead>
                   <tr className="bg-[#071426] text-white text-xs uppercase tracking-wider">
                     <th className="py-4 px-5 font-semibold">Registration Category</th>
-                    <th className="py-4 px-4 font-semibold text-[#E5C07B]">Early Bird</th>
-                    <th className="py-4 px-4 font-semibold">Standard</th>
-                    <th className="py-4 px-4 font-semibold">On-Site</th>
+                    <th className="py-4 px-4 font-semibold text-[#E5C07B]">Full Package</th>
+                    <th className="py-4 px-4 font-semibold">Main Conference</th>
+                    <th className="py-4 px-4 font-semibold">Workshop</th>
                     <th className="py-4 px-5 font-semibold">Entitlements</th>
                     <th className="py-4 px-5 font-semibold text-right">Action</th>
                   </tr>
@@ -561,7 +559,7 @@ export function ConferencePageClient() {
                           type="button"
                           onClick={() =>
                             setRegisteredNotice(
-                              `Pre-selected: ${tier.category} (${convertFee(tier.earlyBird, currency)} Early Bird). Formal invoices are issued by the Zurich Secretariat.`
+                              `Pre-selected: ${tier.category} (${convertFee(tier.earlyBird, currency)} Full Package). Payment via Demand Draft, NEFT or Wire Transfer (Bank of India).`
                             )
                           }
                           className="rounded-sm bg-[#071426] px-3.5 py-1.5 text-xs font-semibold text-[#E5C07B] hover:bg-[#B81D48] hover:text-white transition-colors cursor-pointer"
@@ -598,32 +596,30 @@ export function ConferencePageClient() {
                 <figure className="border-2 border-[#071426] bg-[#071426] p-2.5 rounded-sm">
                   <img
                     src="/images/venue-auditorium.svg"
-                    alt="Architectural perspective of the Auditorium Maximum lecture hall at ETH Zurich"
+                    alt="Auditorium illustration for ICRAIE 2020 at Poornima College of Engineering"
                     className="w-full h-auto block rounded-sm"
                   />
                   <figcaption className="px-2 pt-3 pb-1 text-xs text-[#E5C07B] font-medium">
-                    Auditorium Maximum (HG F 30) — Plenary Sessions &amp; Opening Ceremony
+                    Poornima College of Engineering — Sitapura, Jaipur, Rajasthan 302022
                   </figcaption>
                 </figure>
 
                 <div className="grid sm:grid-cols-2 gap-4">
                   <div className="bg-white border border-[#DEDAD0] border-t-2 border-t-[#071426] p-4 rounded-sm">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-[#B81D48]">
-                      Rail &amp; Transit
+                      How to Reach
                     </h3>
                     <p className="mt-1.5 text-xs text-[#2C3A4B] leading-relaxed">
-                      Zurich Airport (ZRH) to Zurich HB in 11 min via SBB. ETH Link shuttles &amp;
-                      VBZ Tram 69 reach Hönggerberg in 15 min.
+                      ~12 km from Sanganer Airport (Jaipur), ~15 km from Durgapura railway station, and ~22 km from Sindhi Camp bus stand (NH-8, NH-11, NH-12).
                     </p>
                   </div>
                   <div className="bg-white border border-[#DEDAD0] border-t-2 border-t-[#D4A853] p-4 rounded-sm">
                     <h3 className="text-xs font-bold uppercase tracking-wider text-[#B81D48]">
-                      Partner Hotels
+                      Accommodation &amp; Contact
                     </h3>
                     <p className="mt-1.5 text-xs text-[#2C3A4B] leading-relaxed">
-                      Academic blocks reserved at Sorell Hotel Zürichberg &amp; Hotel Rigiblick
-                      using booking code{" "}
-                      <span className="font-mono font-bold text-[#071426]">ICRAIE27</span>.
+                      Limited paid hostel accommodation on prior request. Contact Dr. Mahesh Bundele at{" "}
+                      <span className="font-mono font-bold text-[#071426]">+91-9828999440</span>.
                     </p>
                   </div>
                 </div>
@@ -632,14 +628,13 @@ export function ConferencePageClient() {
               <div className="lg:col-span-6 space-y-6">
                 <div>
                   <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#B81D48]">
-                    07 · ETH Zürich Hönggerberg
+                    07 · Poornima College of Engineering, Jaipur
                   </span>
                   <h2 className="font-serif-display text-3xl sm:text-5xl font-semibold text-[#0B1626] tracking-tight mt-1">
                     Campus Halls &amp; Facilities
                   </h2>
                   <p className="mt-3 text-base text-[#2C3A4B] leading-relaxed">
-                    Inspect the symposium’s four primary architectural venues across the Hönggerberg
-                    &amp; Zentrum campuses.
+                    Overview of the conference spaces at ISI-6, RIICO Institutional Area, Goner Road, Sitapura, Jaipur – 302022, Rajasthan, India.
                   </p>
                 </div>
 
@@ -723,15 +718,13 @@ export function ConferencePageClient() {
                 <ConferenceCrest className="w-10 h-10" />
                 <div>
                   <div className="font-serif-display text-xl font-semibold text-white">
-                    ICRAIE 2027 · Zurich
+                    ICRAIE 2020 · Jaipur
                   </div>
                   <div className="text-xs text-[#E5C07B]">{CONFERENCE_META.fullTitle}</div>
                 </div>
               </div>
               <p className="text-xs text-[#94A3B8] max-w-md leading-relaxed pt-1">
-                Archival proceedings published with IEEE Xplore &amp; Springer LNCS. All dates,
-                committee listings, and program entries on this demonstration site represent sample
-                academic conference data.
+                All accepted and presented papers submitted to IEEE Xplore Digital Library (Record #50510). Event details from icraie.poornima.org; committees preserved from the previous ICRAIE '25 site.
               </p>
             </div>
 
@@ -770,14 +763,14 @@ export function ConferencePageClient() {
                 </a>
               </p>
               <p className="text-[#94A3B8]">
-                ETH Hönggerberg, Stefano-Franscini-Platz 5, 8093 Zürich, Switzerland
+                Poornima College of Engineering, ISI-6, RIICO Institutional Area, Goner Road, Sitapura, Jaipur, Rajasthan – 302022
               </p>
             </div>
           </div>
 
           <div className="mt-10 pt-6 border-t border-white/10 flex flex-wrap items-center justify-between gap-4 text-xs text-[#94A3B8]">
-            <span>© 2027 ICRAIE Organizing Committee. All rights reserved.</span>
-            <span className="font-mono text-[#E5C07B]">ISBN {CONFERENCE_META.isbn}</span>
+            <span>© 2020 Poornima College of Engineering · ICRAIE. All rights reserved.</span>
+            <span className="font-mono text-[#E5C07B]">{CONFERENCE_META.isbn}</span>
           </div>
         </div>
       </footer>

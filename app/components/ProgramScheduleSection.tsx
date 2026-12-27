@@ -4,7 +4,7 @@ import React, { useState, useMemo } from "react";
 import { SCHEDULE_DAYS } from "../data/conference";
 import { ClockIcon, MapPinIcon, SearchIcon } from "./Icons";
 
-const TRACK_FILTERS = ["All", "Track I", "Track II", "Track III", "Track IV"];
+const TRACK_FILTERS = ["All", "Track I", "Track II", "Track III", "Workshops"];
 
 export function ProgramScheduleSection() {
   const [activeDayId, setActiveDayId] = useState(SCHEDULE_DAYS[0].id);
@@ -42,14 +42,14 @@ export function ProgramScheduleSection() {
         <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
           <div className="max-w-2xl">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#B81D48] mb-2">
-              October 14–17, 2027 · ETH Hönggerberg
+              December 1–3, 2020 · Poornima College of Engineering, Jaipur
             </span>
             <h2 className="font-serif-display text-3xl sm:text-5xl font-semibold text-[#0B1626] tracking-tight">
               Technical Program &amp; Timetable
             </h2>
             <p className="mt-3 text-base text-[#2C3A4B] leading-relaxed">
-              Four days of plenary addresses, peer-reviewed paper sessions, and live demonstrations.
-              Select any manuscript ID to inspect its peer-review summary.
+              Three days of plenary addresses, track sessions (CS/IT, ECE, EE), poster displays,
+              and parallel workshops held on 3 December 2020.
             </p>
           </div>
 
@@ -211,9 +211,8 @@ export function ProgramScheduleSection() {
                                   <span className="font-bold text-[#071426] uppercase tracking-wider block mb-1">
                                     Archival Manuscript Summary · Oral Presentation (15 min + 5 min Q&amp;A)
                                   </span>
-                                  Peer-reviewed full paper accepted for the ICRAIE 2027 proceedings.
-                                  Hardware validation datasets and reproducible benchmark scripts are
-                                  archived in the IEEE Xplore companion repository under{" "}
+                                  Peer-reviewed full paper accepted for the ICRAIE 2020 proceedings.
+                                  Submitted to IEEE Xplore Digital Library under Record #50510{" "}
                                   <span className="font-mono font-semibold text-[#B81D48]">
                                     {paper.id}
                                   </span>

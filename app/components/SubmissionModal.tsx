@@ -16,14 +16,14 @@ export function SubmissionModal({ isOpen, onClose }: SubmissionModalProps) {
   const [email, setEmail] = useState("");
   const [affiliation, setAffiliation] = useState("");
   const [track, setTrack] = useState(RESEARCH_TRACKS[0].id);
-  const [paperType, setPaperType] = useState("Full Paper (8 pages)");
+  const [paperType, setPaperType] = useState("Full Paper (4–6 pages)");
 
   if (!isOpen) return null;
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     const randomNum = Math.floor(1000 + Math.random() * 8999);
-    setSubmittedId(`ICRAIE-2027-${randomNum}`);
+    setSubmittedId(`ICRAIE-2020-${randomNum}`);
   };
 
   const handleResetAndClose = () => {

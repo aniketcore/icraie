@@ -25,15 +25,15 @@ export function KeynoteSection() {
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 border-b border-white/15 pb-8">
           <div className="max-w-2xl">
             <span className="inline-block text-xs font-bold uppercase tracking-widest text-[#E5C07B] mb-2">
-              Auditorium Maximum · Plenary Series
+              Poornima College of Engineering · Plenary Series
             </span>
             <h2 className="font-serif-display text-3xl sm:text-5xl font-semibold text-white tracking-tight">
               Distinguished Keynote Lectures
             </h2>
           </div>
           <p className="text-sm sm:text-base text-[#CBD5E1] max-w-md leading-relaxed">
-            Four morning plenary addresses uniting tactile manipulation, formal safety verification,
-            neuromorphic vision, and extreme field autonomy.
+            Four distinguished keynote speakers from Poland, Australia, France, and Malaysia
+            spanning IoT, cloud computing, high performance computing, and semiconductor engineering.
           </p>
         </div>
 

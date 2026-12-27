@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "ICRAIE 2027 — 14th International Conference on Robotics, Automation & Intelligent Engineering",
+  title: "ICRAIE 2020 — 4th IEEE International Conference on Recent Advances and Innovations in Engineering",
   description:
-    "Annual international academic symposium on autonomous robotics, precision control, edge intelligence, and human-centered automation. October 14–17, 2027 · Zurich, Switzerland.",
+    "4th IEEE International Conference and Workshops on Recent Advances and Innovations in Engineering (IEEE Record #50510). December 1–3, 2020 · Jaipur, Rajasthan, India.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {

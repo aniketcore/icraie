@@ -8,7 +8,7 @@ export function ConferenceCrest({ className = "w-10 h-10" }: { className?: strin
       fill="none"
       xmlns="http://www.w3.org/2000/svg"
       role="img"
-      aria-label="ICRAIE 2027 Official Conference Seal"
+      aria-label="ICRAIE 2020 Official Conference Seal"
     >
       <circle cx="32" cy="32" r="30" fill="#071426" stroke="#D4A853" strokeWidth="2.2" />
       <circle cx="32" cy="32" r="25" stroke="#B81D48" strokeWidth="1.2" strokeDasharray="3 2" />
