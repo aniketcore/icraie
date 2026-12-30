@@ -5,7 +5,7 @@ import { registrationNotes, siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Registration",
-  description: "Registration fees, policies, and submission details for ICRAIE 2020.",
+  description: "Registration fees, policies, and submission details for ICRAIE 2027.",
 };
 
 export default function RegistrationPage() {
@@ -17,7 +17,7 @@ export default function RegistrationPage() {
         description="Important fee policies and registration details for authors and participants."
       />
 
-      <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="rounded-lg border border-dashed border-slate-300 bg-slate-50 p-6">
           <h2 className="text-lg font-bold text-navy-900">Registration Fee Schedule</h2>
           <p className="mt-2 text-sm leading-6 text-slate-600">
@@ -55,7 +55,7 @@ export default function RegistrationPage() {
         </div>
 
         <p className="mt-6 text-xs text-slate-500">
-          Last date of registration: <strong>15 November 2020</strong>. Please review the{" "}
+          Last date of registration: <strong>15 November 2027</strong>. Please review the{" "}
           <Link
             href="/more/ieee-no-show-policy"
             className="text-brand-700 hover:underline"

@@ -6,22 +6,30 @@ interface PageHeaderProps {
 
 export function PageHeader({ eyebrow, title, description }: PageHeaderProps) {
   return (
-    <section className="border-b border-slate-200 bg-slate-50">
-      <div className="mx-auto max-w-6xl px-4 py-12 sm:px-6 sm:py-14">
-        {eyebrow && (
-          <p className="text-xs font-semibold uppercase tracking-widest text-brand-700">
-            {eyebrow}
-          </p>
-        )}
-        <h1 className="mt-2 text-3xl font-bold tracking-tight text-navy-900 sm:text-4xl">
+    <div className="mb-8 text-center">
+      {eyebrow && (
+        <span className="inline-block rounded-full border border-brand-700/20 bg-brand-50 px-3 py-1 text-[11px] font-bold uppercase tracking-widest text-brand-700">
+          {eyebrow}
+        </span>
+      )}
+      <div className="mt-3 flex items-center justify-center gap-4">
+        <span
+          aria-hidden="true"
+          className="h-[2px] flex-1 max-w-20 bg-gradient-to-r from-transparent to-brand-700"
+        />
+        <h1 className="text-2xl font-extrabold tracking-tight text-navy-900 sm:text-3xl">
           {title}
         </h1>
-        {description && (
-          <p className="mt-3 max-w-2xl text-base leading-7 text-slate-600">
-            {description}
-          </p>
-        )}
+        <span
+          aria-hidden="true"
+          className="h-[2px] flex-1 max-w-20 bg-gradient-to-l from-transparent to-brand-700"
+        />
       </div>
-    </section>
+      {description && (
+        <p className="mx-auto mt-3 max-w-2xl text-sm leading-6 text-slate-600 sm:text-base">
+          {description}
+        </p>
+      )}
+    </div>
   );
 }

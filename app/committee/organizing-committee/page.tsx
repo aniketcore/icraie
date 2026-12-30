@@ -16,7 +16,7 @@ export default function OrganizingCommitteePage() {
         description="Committee members responsible for planning and hosting ICRAIE 2025."
       />
 
-      <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="divide-y divide-slate-200 overflow-hidden rounded-lg border border-slate-200 bg-white">
           {organizingCommittee.map((group) => (
             <div

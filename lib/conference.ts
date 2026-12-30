@@ -1,15 +1,15 @@
 export const siteConfig = {
-  shortName: "ICRAIE 2020",
-  edition: "4th Edition",
+  shortName: "ICRAIE 2027",
+  edition: "11th Edition",
   fullName:
-    "4th IEEE International Conference and Workshops on Recent Advances and Innovations in Engineering",
+    "11th IEEE International Conference and Workshops on Recent Advances and Innovations in Engineering",
   ieeeRecord: "IEEE Record #50510",
   theme: "Recent Advances and Innovations in Engineering",
-  dates: "1 – 3 December 2020",
+  dates: "1 – 3 December 2027",
   venueShort: "Poornima College of Engineering",
   city: "Jaipur, Rajasthan, India",
   email: "maheshbundele@poornima.org",
-  copyright: "© 2020 Poornima College of Engineering. All Rights Reserved.",
+  copyright: "© 2027 Poornima College of Engineering. All Rights Reserved.",
   links: {
     paperSubmission: "https://www.icraie.poornima.org/Call_for_Papers.html",
     ieeeTemplate: "https://www.ieee.org/conferences/publishing/templates.html",
@@ -65,11 +65,11 @@ export const navigation: NavItem[] = [
 ];
 
 export const importantDates = [
-  { label: "Workshop Proposal Submission", date: "31 May 2020" },
-  { label: "Full Paper & Tutorial Submission", date: "30 June 2020" },
-  { label: "Acceptance Notification", date: "31 August 2020" },
-  { label: "Camera-Ready Submission (Reg: 15 Nov)", date: "30 October 2020" },
-  { label: "Conference Dates", date: "1 – 3 December 2020", highlight: true },
+  { label: "Workshop Proposal Submission", date: "31 May 2027" },
+  { label: "Full Paper & Tutorial Submission", date: "30 June 2027" },
+  { label: "Acceptance Notification", date: "31 August 2027" },
+  { label: "Camera-Ready Submission (Reg: 15 Nov)", date: "30 October 2027" },
+  { label: "Conference Dates", date: "1 – 3 December 2027", highlight: true },
 ];
 
 export const conferenceTopics = [
@@ -107,7 +107,7 @@ export const conferenceTopics = [
     ],
   },
   {
-    title: "Workshops & Tutorials (3 December 2020)",
+    title: "Workshops & Tutorials (3 December 2027)",
     items: [
       "Big Data & Pervasive Computing",
       "Software Defined Networking / NFV & Hardware Security",
@@ -368,7 +368,7 @@ export const venueInfo = {
   ],
   description: [
     "Poornima College of Engineering (PCE), established in 2000, is the flagship institution of the Poornima Group of Colleges in Jaipur, Rajasthan, India. It offers seven B.Tech. programs (Computer Engineering, Electronics & Communication Engineering, Electrical Engineering, Electronics & Instrumentation Engineering, Information Technology, Mechanical Engineering, and Civil Engineering) along with two M.Tech. programs (Computer Engineering and VLSI Design).",
-    "ICRAIE 2020 is organized by Universiti Teknologi MARA (UiTM) Kedah Branch, Malaysia in collaboration with Poornima College of Engineering, Jaipur, with IEEE Delhi Section as technical and financial sponsor.",
+    "ICRAIE 2027 is organized by Universiti Teknologi MARA (UiTM) Kedah Branch, Malaysia in collaboration with Poornima College of Engineering, Jaipur, with IEEE Delhi Section as technical and financial sponsor.",
   ],
   nearby: [
     { place: "Sanganer Airport (Jaipur International Airport)", distance: "~12 km" },

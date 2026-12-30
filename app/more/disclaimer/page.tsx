@@ -3,7 +3,7 @@ import { PageHeader } from "@/components/PageHeader";
 
 export const metadata: Metadata = {
   title: "Disclaimer",
-  description: "Conference disclaimer for ICRAIE 2020.",
+  description: "Conference disclaimer for ICRAIE 2027.",
 };
 
 export default function DisclaimerPage() {
@@ -14,7 +14,7 @@ export default function DisclaimerPage() {
         title="Disclaimer"
       />
 
-      <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <p className="text-sm leading-7 text-slate-600 sm:text-base">
           The information and views presented during this conference are those of the speakers
           and participants and do not necessarily reflect the official policies or positions of

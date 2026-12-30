@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 import { SiteHeader } from "@/components/SiteHeader";
 import { SiteFooter } from "@/components/SiteFooter";
+import { ConferenceShell } from "@/components/ConferenceShell";
 import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
@@ -17,9 +18,11 @@ export default function RootLayout({
 }: Readonly<{ children: React.ReactNode }>) {
   return (
     <html lang="en">
-      <body className="flex min-h-screen flex-col bg-white text-slate-900">
+      <body className="flex min-h-screen flex-col bg-slate-50 text-slate-900">
         <SiteHeader />
-        <main className="flex-1">{children}</main>
+        <div className="flex-1">
+          <ConferenceShell>{children}</ConferenceShell>
+        </div>
         <SiteFooter />
       </body>
     </html>

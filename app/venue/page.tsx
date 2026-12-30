@@ -4,7 +4,7 @@ import { siteConfig, venueInfo } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Venue",
-  description: "Venue information, campus address, and transit distances for ICRAIE 2020.",
+  description: "Venue information, campus address, and transit distances for ICRAIE 2027.",
 };
 
 export default function VenuePage() {
@@ -16,7 +16,7 @@ export default function VenuePage() {
         description={venueInfo.name}
       />
 
-      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="grid gap-10 lg:grid-cols-3">
           <div className="space-y-4 lg:col-span-2">
             <h2 className="text-2xl font-bold text-navy-900">{venueInfo.name}</h2>

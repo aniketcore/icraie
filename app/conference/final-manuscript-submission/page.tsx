@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Final Manuscript Submission",
-  description: "Camera-ready manuscript preparation checklist for accepted ICRAIE 2020 papers.",
+  description: "Camera-ready manuscript preparation checklist for accepted ICRAIE 2027 papers.",
 };
 
 const steps = [
@@ -32,7 +32,7 @@ export default function FinalManuscriptSubmissionPage() {
         description="Guidelines for preparing and submitting the camera-ready version of accepted papers."
       />
 
-      <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="space-y-4">
           {steps.map((step, index) => (
             <div
@@ -66,7 +66,7 @@ export default function FinalManuscriptSubmissionPage() {
         </div>
 
         <p className="mt-8 text-xs text-slate-500">
-          Camera-ready paper submission deadline: <strong>30 October 2020</strong> (PDF eXpress Conference ID: <strong>51050XP</strong>).
+          Camera-ready paper submission deadline: <strong>30 October 2027</strong> (PDF eXpress Conference ID: <strong>51050XP</strong>).
         </p>
       </section>
     </>

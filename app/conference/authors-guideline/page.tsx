@@ -5,7 +5,7 @@ import { siteConfig } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Author's Guideline",
-  description: "Full paper submission, review, and publication guidelines for ICRAIE 2020.",
+  description: "Full paper submission, review, and publication guidelines for ICRAIE 2027.",
 };
 
 const rules = [
@@ -23,10 +23,10 @@ export default function AuthorsGuidelinePage() {
       <PageHeader
         eyebrow="Conference"
         title="Author's Guideline"
-        description="Instructions for preparing, submitting, registering, and publishing papers at ICRAIE 2020."
+        description="Instructions for preparing, submitting, registering, and publishing papers at ICRAIE 2027."
       />
 
-      <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="space-y-10">
           <div>
             <h2 className="text-xl font-bold text-navy-900">

@@ -17,7 +17,7 @@ export default function TechnicalCommitteePage() {
         description="International researchers and reviewers overseeing the peer-review process for ICRAIE 2025."
       />
 
-      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <TechnicalCommitteeList members={technicalCommittee} />
       </section>
     </>

@@ -16,7 +16,7 @@ export default function PastEventsPage() {
         description="Explore previous editions of the IEEE International Conference on Recent Advances and Innovations in Engineering."
       />
 
-      <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="grid gap-4 sm:grid-cols-2">
           {pastEvents.map((event) => (
             <a

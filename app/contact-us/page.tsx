@@ -5,7 +5,7 @@ import { siteConfig, venueInfo } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Contact Us",
-  description: "Get in touch with the ICRAIE 2020 organizing committee.",
+  description: "Get in touch with the ICRAIE 2027 organizing committee.",
 };
 
 export default function ContactUsPage() {
@@ -17,7 +17,7 @@ export default function ContactUsPage() {
         description="Have questions about submissions, registration, sponsorship, or attendance? Reach out to our secretariat."
       />
 
-      <section className="mx-auto max-w-4xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="grid gap-6 sm:grid-cols-2">
           <div className="rounded-lg border border-slate-200 bg-white p-6">
             <h2 className="text-xs font-semibold uppercase tracking-wider text-brand-700">

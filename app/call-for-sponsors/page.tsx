@@ -5,7 +5,7 @@ import { siteConfig, sponsorTiers } from "@/lib/conference";
 
 export const metadata: Metadata = {
   title: "Call for Sponsors",
-  description: "Sponsorship packages and opportunities for ICRAIE 2020.",
+  description: "Sponsorship packages and opportunities for ICRAIE 2027.",
 };
 
 export default function CallForSponsorsPage() {
@@ -14,10 +14,10 @@ export default function CallForSponsorsPage() {
       <PageHeader
         eyebrow="Partnerships"
         title="Call for Sponsors"
-        description="Connect your organization with researchers, educators, and industry leaders at ICRAIE 2020. Platinum Patron (INR 300,000 / USD 4,500) is also available."
+        description="Connect your organization with researchers, educators, and industry leaders at ICRAIE 2027. Platinum Patron (INR 300,000 / USD 4,500) is also available."
       />
 
-      <section className="mx-auto max-w-6xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="max-w-3xl space-y-4 text-sm leading-7 text-slate-600 sm:text-base">
           <p>
             Sponsoring {siteConfig.shortName} offers a valuable opportunity to engage with

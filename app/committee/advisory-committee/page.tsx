@@ -16,7 +16,7 @@ export default function AdvisoryCommitteePage() {
         description="Senior academic advisors guiding the strategic direction of ICRAIE 2025."
       />
 
-      <section className="mx-auto max-w-5xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="grid gap-4 sm:grid-cols-2">
           {advisoryCommittee.map((member) => (
             <div

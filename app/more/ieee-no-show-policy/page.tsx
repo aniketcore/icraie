@@ -15,7 +15,7 @@ export default function IeeeNoShowPolicyPage() {
         description="Mandatory presentation requirement for papers submitted to IEEE Xplore."
       />
 
-      <section className="mx-auto max-w-3xl px-4 py-12 sm:px-6">
+      <section className="rounded-xl border border-slate-200 bg-white p-6 shadow-2xs sm:p-8">
         <div className="rounded-lg border border-amber-200 bg-amber-50 p-6 sm:p-8">
           <p className="text-sm leading-7 text-slate-800 sm:text-base">
             Please take note that IEEE enforces a strict no-show policy. If your paper is
