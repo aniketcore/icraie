@@ -20,7 +20,7 @@ export function ConferenceShell({ children }: { children: React.ReactNode }) {
         <section className="relative overflow-hidden bg-navy-900 text-white">
           <img
             src="/images/poornima/featured-campus.jpg"
-            alt="Poornima Campus, Jaipur"
+            alt="Poornima College of Engineering, Jaipur"
             className="absolute inset-0 h-full w-full object-cover object-center opacity-35"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-[#0a1d30]/95 via-[#0f2942]/85 to-[#1e5f99]/65" />
@@ -78,19 +78,35 @@ export function ConferenceShell({ children }: { children: React.ReactNode }) {
         role="region"
         aria-label="Important announcements"
       >
-        <div className="ml-3 shrink-0 rounded-sm bg-gradient-to-r from-[#0f2942] to-[#1e5f99] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-white shadow-2xs sm:ml-6">
-          Important
+        <div className="relative z-10 flex shrink-0 items-center bg-white pl-3 pr-3 sm:pl-6">
+          <span className="rounded-sm bg-gradient-to-r from-[#0f2942] to-[#1e5f99] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-white shadow-2xs">
+            Important
+          </span>
         </div>
-        <div className="relative flex-1 overflow-hidden px-4">
-          <div className="ticker-track gap-10">
-            {announcements.concat(announcements).map((msg, idx) => (
-              <span
-                key={`${idx}-${msg.slice(0, 12)}`}
-                className="whitespace-nowrap text-xs font-semibold text-navy-900 sm:text-sm"
-              >
-                &bull;&nbsp; {msg}
-              </span>
-            ))}
+        <div className="relative min-w-0 flex-1 overflow-hidden">
+          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-6 bg-gradient-to-r from-white to-transparent" />
+          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-6 bg-gradient-to-l from-white to-transparent" />
+          <div className="ticker-track">
+            <div className="ticker-group">
+              {announcements.map((msg, idx) => (
+                <span
+                  key={`a-${idx}`}
+                  className="shrink-0 whitespace-nowrap pr-12 text-xs font-semibold text-navy-900 sm:text-sm"
+                >
+                  &bull;&nbsp; {msg}
+                </span>
+              ))}
+            </div>
+            <div className="ticker-group" aria-hidden="true">
+              {announcements.map((msg, idx) => (
+                <span
+                  key={`b-${idx}`}
+                  className="shrink-0 whitespace-nowrap pr-12 text-xs font-semibold text-navy-900 sm:text-sm"
+                >
+                  &bull;&nbsp; {msg}
+                </span>
+              ))}
+            </div>
           </div>
         </div>
       </div>

@@ -22,7 +22,7 @@ export default function VenuePage() {
             <h2 className="text-2xl font-bold text-navy-900">{venueInfo.name}</h2>
             <img
               src="/images/poornima/featured-campus.jpg"
-              alt="Poornima Campus, Jaipur"
+              alt="Poornima College of Engineering, Jaipur"
               className="w-full rounded-lg border border-slate-200 object-cover"
             />
             {venueInfo.description.map((paragraph) => (

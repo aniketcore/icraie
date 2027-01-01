@@ -42,21 +42,35 @@ h4 {
 
 @keyframes ticker-scroll {
   0% {
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
 .ticker-track {
   display: flex;
   width: max-content;
-  animation: ticker-scroll 38s linear infinite;
+  will-change: transform;
+  backface-visibility: hidden;
+  animation: ticker-scroll 45s linear infinite;
+}
+
+.ticker-group {
+  display: flex;
+  flex-shrink: 0;
+  align-items: center;
 }
 
 .ticker-banner:hover .ticker-track {
   animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ticker-track {
+    animation: none;
+  }
 }
 
 .section-bar-heading {
