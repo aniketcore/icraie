@@ -10,6 +10,30 @@ export function SiteHeader() {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
   const navRef = useRef<HTMLDivElement>(null);
+  const closeTimerRef = useRef<ReturnType<typeof setTimeout> | null>(null);
+
+  const clearCloseTimer = () => {
+    if (closeTimerRef.current) {
+      clearTimeout(closeTimerRef.current);
+      closeTimerRef.current = null;
+    }
+  };
+
+  const openMenu = (label: string) => {
+    clearCloseTimer();
+    setOpenDropdown(label);
+  };
+
+  const scheduleClose = () => {
+    clearCloseTimer();
+    closeTimerRef.current = setTimeout(() => {
+      setOpenDropdown(null);
+    }, 150);
+  };
+
+  useEffect(() => {
+    return () => clearCloseTimer();
+  }, []);
 
   useEffect(() => {
     setMobileOpen(false);
@@ -77,10 +101,18 @@ export function SiteHeader() {
               const groupActive = item.children.some((c) => isActive(c.href));
               const isOpen = openDropdown === item.label;
               return (
-                <div className="relative" key={item.label}>
+                <div
+                  className="relative"
+                  key={item.label}
+                  onMouseEnter={() => openMenu(item.label)}
+                  onMouseLeave={scheduleClose}
+                >
                   <button
                     type="button"
-                    onClick={() => setOpenDropdown(isOpen ? null : item.label)}
+                    onClick={() => {
+                      clearCloseTimer();
+                      setOpenDropdown(isOpen ? null : item.label);
+                    }}
                     className={`flex items-center gap-1 rounded-md px-3 py-2 text-sm font-semibold transition-colors ${
                       groupActive || isOpen
                         ? "bg-white/20 text-white"
@@ -106,25 +138,30 @@ export function SiteHeader() {
                     </svg>
                   </button>
                   {isOpen && (
-                    <div
-                      role="menu"
-                      className="absolute left-0 top-full mt-2 w-60 rounded-lg border border-slate-200 bg-white py-1.5 text-slate-800 shadow-xl shadow-slate-900/15"
-                    >
-                      {item.children.map((child) => (
-                        <Link
-                          key={child.href}
-                          href={child.href}
-                          role="menuitem"
-                          onClick={() => setOpenDropdown(null)}
-                          className={`block px-4 py-2 text-sm transition-colors ${
-                            isActive(child.href)
-                              ? "bg-brand-50 font-bold text-brand-700"
-                              : "font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900"
-                          }`}
-                        >
-                          {child.label}
-                        </Link>
-                      ))}
+                    <div className="absolute left-0 top-full pt-2">
+                      <div
+                        role="menu"
+                        className="w-60 rounded-lg border border-slate-200 bg-white py-1.5 text-slate-800 shadow-xl shadow-slate-900/15"
+                      >
+                        {item.children.map((child) => (
+                          <Link
+                            key={child.href}
+                            href={child.href}
+                            role="menuitem"
+                            onClick={() => {
+                              clearCloseTimer();
+                              setOpenDropdown(null);
+                            }}
+                            className={`block px-4 py-2 text-sm transition-colors ${
+                              isActive(child.href)
+                                ? "bg-brand-50 font-bold text-brand-700"
+                                : "font-medium text-slate-700 hover:bg-slate-50 hover:text-navy-900"
+                            }`}
+                          >
+                            {child.label}
+                          </Link>
+                        ))}
+                      </div>
                     </div>
                   )}
                 </div>
