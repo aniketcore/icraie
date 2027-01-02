@@ -1,13 +1,7 @@
 "use client";
 
 import { usePathname } from "next/navigation";
-import { importantDates, siteConfig } from "@/lib/conference";
-
-const announcements = [
-  `${siteConfig.fullName} (${siteConfig.shortName}) — ${siteConfig.dates} at ${siteConfig.venueShort}, Jaipur.`,
-  `Full paper submission deadline: 30 June 2027 · Camera-ready: 30 October 2027 · Registration: 15 November 2027.`,
-  `Accepted and presented papers are submitted to IEEE Xplore Digital Library (${siteConfig.ieeeRecord}).`,
-];
+import { siteConfig } from "@/lib/conference";
 
 export function ConferenceShell({ children }: { children: React.ReactNode }) {
   const pathname = usePathname();
@@ -72,45 +66,6 @@ export function ConferenceShell({ children }: { children: React.ReactNode }) {
         </section>
       )}
 
-      {/* PERCAA-style Important Announcements Ticker Strip */}
-      <div
-        className="ticker-banner flex w-full items-center overflow-hidden border-y border-slate-200 bg-white py-1.5"
-        role="region"
-        aria-label="Important announcements"
-      >
-        <div className="relative z-10 flex shrink-0 items-center bg-white pl-3 pr-3 sm:pl-6">
-          <span className="rounded-sm bg-gradient-to-r from-[#0f2942] to-[#1e5f99] px-3.5 py-1.5 text-[11px] font-extrabold uppercase tracking-widest text-white shadow-2xs">
-            Important
-          </span>
-        </div>
-        <div className="relative min-w-0 flex-1 overflow-hidden">
-          <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-6 bg-gradient-to-r from-white to-transparent" />
-          <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-6 bg-gradient-to-l from-white to-transparent" />
-          <div className="ticker-track">
-            <div className="ticker-group">
-              {announcements.map((msg, idx) => (
-                <span
-                  key={`a-${idx}`}
-                  className="shrink-0 whitespace-nowrap pr-12 text-xs font-semibold text-navy-900 sm:text-sm"
-                >
-                  &bull;&nbsp; {msg}
-                </span>
-              ))}
-            </div>
-            <div className="ticker-group" aria-hidden="true">
-              {announcements.map((msg, idx) => (
-                <span
-                  key={`b-${idx}`}
-                  className="shrink-0 whitespace-nowrap pr-12 text-xs font-semibold text-navy-900 sm:text-sm"
-                >
-                  &bull;&nbsp; {msg}
-                </span>
-              ))}
-            </div>
-          </div>
-        </div>
-      </div>
-
       {/* PERCAA-style Two-Column Body + Sticky Right Sidebar */}
       <div className="mx-auto flex w-full max-w-[1320px] flex-col items-start gap-8 px-4 py-10 sm:px-6 lg:flex-row lg:py-12">
         <main className="w-full min-w-0 flex-1">{children}</main>
@@ -145,55 +100,39 @@ export function ConferenceShell({ children }: { children: React.ReactNode }) {
             </div>
           </section>
 
-          {/* Important Dates Table */}
-          <section>
-            <h2 className="section-bar-heading mb-3">Important Dates</h2>
-            <div className="overflow-hidden rounded-xl border border-slate-200 bg-white shadow-2xs">
-              <table className="w-full text-left text-xs sm:text-sm">
-                <thead className="bg-navy-900 text-white">
-                  <tr>
-                    <th className="px-3.5 py-2.5 font-bold">Event</th>
-                    <th className="px-3.5 py-2.5 text-right font-bold">Date</th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-slate-100">
-                  {importantDates.map((item) => (
-                    <tr
-                      key={item.label}
-                      className={item.highlight ? "bg-brand-50/80" : "hover:bg-slate-50"}
-                    >
-                      <td className="px-3.5 py-2.5 font-medium text-slate-700">
-                        {item.label}
-                      </td>
-                      <td
-                        className={`whitespace-nowrap px-3.5 py-2.5 text-right font-bold ${
-                          item.highlight ? "text-brand-700" : "text-navy-900"
-                        }`}
-                      >
-                        {item.date}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-          </section>
-
           {/* Sponsored By */}
           <section>
             <h2 className="section-bar-heading mb-3">Sponsored By</h2>
-            <div className="flex flex-col items-center gap-4 rounded-xl border border-slate-200 bg-white p-5 shadow-2xs">
-              <img
-                src="/images/poornima/sponsor-ieee-pce.png"
-                alt="IEEE Delhi Section and Poornima College of Engineering"
-                className="h-12 w-auto object-contain"
-              />
-              <div className="w-full border-t border-slate-100 pt-3 flex justify-center">
+            <div className="flex flex-col gap-5 rounded-xl border border-slate-200 bg-white p-5 shadow-2xs">
+              <div className="text-center">
+                <img
+                  src="/images/poornima/sponsor-ieee-pce.png"
+                  alt="IEEE Delhi Section and Poornima College of Engineering"
+                  className="mx-auto h-20 w-full object-contain"
+                />
+                <div className="mt-2.5 space-y-0.5">
+                  <p className="text-sm font-bold text-navy-900">IEEE Delhi Section</p>
+                  <p className="text-xs font-medium text-slate-600">
+                    Technical &amp; Financial Sponsor
+                  </p>
+                  <p className="pt-1 text-sm font-bold text-navy-900">
+                    Poornima College of Engineering
+                  </p>
+                  <p className="text-xs font-medium text-slate-600">Jaipur, Rajasthan, India</p>
+                </div>
+              </div>
+
+              <div className="border-t border-slate-100 pt-5 text-center">
                 <img
                   src="/images/poornima/sponsor-societies.png"
                   alt="IEI, ISTE, and ISLE"
-                  className="h-11 w-auto object-contain"
+                  className="mx-auto h-20 w-full object-contain"
                 />
+                <ul className="mt-2.5 space-y-1 text-xs font-semibold text-navy-900">
+                  <li>The Institution of Engineers (India) — IEI</li>
+                  <li>Indian Society for Technical Education — ISTE</li>
+                  <li>Indian Society of Lighting Engineers — ISLE</li>
+                </ul>
               </div>
             </div>
           </section>

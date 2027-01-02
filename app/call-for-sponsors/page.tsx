@@ -36,11 +36,7 @@ export default function CallForSponsorsPage() {
           {sponsorTiers.map((tier) => (
             <div
               key={tier.name}
-              className={`flex flex-col rounded-lg border p-6 ${
-                tier.highlight
-                  ? "border-brand-700 bg-brand-50/50"
-                  : "border-slate-200 bg-white"
-              }`}
+              className="flex flex-col rounded-lg border border-slate-200 bg-white p-6 transition-all duration-200 hover:-translate-y-0.5 hover:border-brand-700 hover:bg-brand-50/50 hover:shadow-md"
             >
               <h2 className="text-lg font-bold text-navy-900">{tier.name}</h2>
               <p className="mt-2 text-3xl font-bold tracking-tight text-brand-700">

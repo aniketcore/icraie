@@ -30,6 +30,17 @@ export interface NavItem {
 export const navigation: NavItem[] = [
   { label: "Home", href: "/" },
   {
+    label: "Announcement",
+    children: [
+      { label: "Call for Papers", href: "/announcement/call-for-papers" },
+      { label: "Author Guidelines", href: "/conference/authors-guideline" },
+      { label: "Call for Workshops", href: "/announcement/call-for-workshops" },
+      { label: "Call for Tutorials", href: "/announcement/call-for-tutorials" },
+      { label: "Call for Sponsorship", href: "/call-for-sponsors" },
+      { label: "Important Dates", href: "/announcement/important-dates" },
+    ],
+  },
+  {
     label: "Conference",
     children: [
       { label: "Keynote Speakers", href: "/conference/keynote-speakers" },
@@ -51,7 +62,6 @@ export const navigation: NavItem[] = [
     ],
   },
   { label: "Registration", href: "/registration" },
-  { label: "Sponsors", href: "/call-for-sponsors" },
   { label: "Venue", href: "/venue" },
   {
     label: "More",
